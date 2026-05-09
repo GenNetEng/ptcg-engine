@@ -1,0 +1,1794 @@
+{
+  "Scyther — Cut Up": {
+    "pattern": "PURE_DAMAGE",
+    "card": "Scyther",
+    "card_id": "sv5-1",
+    "attack": "Cut Up",
+    "damage": "10",
+    "text": ""
+  },
+  "Scyther — Slashing Strike": {
+    "pattern": "DAMAGE_CANT_USE_NEXT_TURN",
+    "card": "Scyther",
+    "card_id": "sv5-1",
+    "attack": "Slashing Strike",
+    "damage": "60",
+    "text": "During your next turn, this Pokémon can't use Slashing Strike."
+  },
+  "Pineco — Ram": {
+    "pattern": "PURE_DAMAGE",
+    "card": "Pineco",
+    "card_id": "sv5-2",
+    "attack": "Ram",
+    "damage": "50",
+    "text": ""
+  },
+  "Seedot — Rigidify": {
+    "pattern": "DAMAGE_REDUCE_SELF_NEXT_TURN",
+    "card": "Seedot",
+    "card_id": "sv5-3",
+    "attack": "Rigidify",
+    "damage": "",
+    "text": "During your opponent's next turn, this Pokémon takes 30 less damage from attacks (after applying Weakness and Resistance)."
+  },
+  "Seedot — Hang Down": {
+    "pattern": "PURE_DAMAGE",
+    "card": "Seedot",
+    "card_id": "sv5-3",
+    "attack": "Hang Down",
+    "damage": "20",
+    "text": ""
+  },
+  "Nuzleaf — Corkscrew Punch": {
+    "pattern": "PURE_DAMAGE",
+    "card": "Nuzleaf",
+    "card_id": "sv5-4",
+    "attack": "Corkscrew Punch",
+    "damage": "20",
+    "text": ""
+  },
+  "Nuzleaf — Comet Slap": {
+    "pattern": "FLIP_COINS_DAMAGE",
+    "card": "Nuzleaf",
+    "card_id": "sv5-4",
+    "attack": "Comet Slap",
+    "damage": "30×",
+    "text": "Flip 3 coins. This attack does 30 damage for each heads."
+  },
+  "Shiftry — Expelling Tornado": {
+    "pattern": "SHUFFLE_OPPONENT_BENCH",
+    "card": "Shiftry",
+    "card_id": "sv5-163",
+    "attack": "Expelling Tornado",
+    "damage": "",
+    "text": "Choose 3 of your opponent's Benched Pokémon. If you do, shuffle all of your opponent's Benched Pokémon that you didn't choose, and all cards attached to those Pokémon, into their deck."
+  },
+  "Shiftry — Energy Loop": {
+    "pattern": "DAMAGE_BOUNCE_SELF_ENERGY",
+    "card": "Shiftry",
+    "card_id": "sv5-163",
+    "attack": "Energy Loop",
+    "damage": "140",
+    "text": "Put an Energy attached to this Pokémon into your hand."
+  },
+  "Shroomish — Double Headbutt": {
+    "pattern": "FLIP_COINS_DAMAGE",
+    "card": "Shroomish",
+    "card_id": "sv5-6",
+    "attack": "Double Headbutt",
+    "damage": "10×",
+    "text": "Flip 2 coins. This attack does 10 damage for each heads."
+  },
+  "Shroomish — Seed Bomb": {
+    "pattern": "PURE_DAMAGE",
+    "card": "Shroomish",
+    "card_id": "sv5-6",
+    "attack": "Seed Bomb",
+    "damage": "20",
+    "text": ""
+  },
+  "Breloom — Punch": {
+    "pattern": "PURE_DAMAGE",
+    "card": "Breloom",
+    "card_id": "sv5-7",
+    "attack": "Punch",
+    "damage": "30",
+    "text": ""
+  },
+  "Breloom — Knuckle Impact": {
+    "pattern": "DAMAGE_CANT_ATTACK_NEXT_TURN",
+    "card": "Breloom",
+    "card_id": "sv5-7",
+    "attack": "Knuckle Impact",
+    "damage": "120",
+    "text": "During your next turn, this Pokémon can't attack."
+  },
+  "Roselia — Leaf Step": {
+    "pattern": "PURE_DAMAGE",
+    "card": "Roselia",
+    "card_id": "sv5-8",
+    "attack": "Leaf Step",
+    "damage": "10",
+    "text": ""
+  },
+  "Roserade — Bind Down": {
+    "pattern": "OPPONENT_CANT_RETREAT",
+    "card": "Roserade",
+    "card_id": "sv5-9",
+    "attack": "Bind Down",
+    "damage": "70",
+    "text": "During your opponent's next turn, the Defending Pokémon can't retreat."
+  },
+  "Turtwig — Leafage": {
+    "pattern": "PURE_DAMAGE",
+    "card": "Turtwig",
+    "card_id": "sv5-10",
+    "attack": "Leafage",
+    "damage": "30",
+    "text": ""
+  },
+  "Grotle — Cut": {
+    "pattern": "PURE_DAMAGE",
+    "card": "Grotle",
+    "card_id": "sv5-164",
+    "attack": "Cut",
+    "damage": "20",
+    "text": ""
+  },
+  "Grotle — Ramming Shell": {
+    "pattern": "DAMAGE_REDUCE_SELF_NEXT_TURN",
+    "card": "Grotle",
+    "card_id": "sv5-164",
+    "attack": "Ramming Shell",
+    "damage": "50",
+    "text": "During your opponent's next turn, this Pokémon takes 20 less damage from attacks (after applying Weakness and Resistance)."
+  },
+  "Torterra ex — Forest March": {
+    "pattern": "DAMAGE_SCALED_BY_OWN_POKEMON_COUNT",
+    "card": "Torterra ex",
+    "card_id": "sv5-185",
+    "attack": "Forest March",
+    "damage": "30×",
+    "text": "This attack does 30 damage for each of your Grass Pokémon in play."
+  },
+  "Torterra ex — Jungle Hammer": {
+    "pattern": "DAMAGE_HEAL_SELF",
+    "card": "Torterra ex",
+    "card_id": "sv5-185",
+    "attack": "Jungle Hammer",
+    "damage": "150",
+    "text": "Heal 50 damage from this Pokémon."
+  },
+  "Shaymin — Pinpoint Dive": {
+    "pattern": "DAMAGE_SPREAD_BENCH_EX_V",
+    "card": "Shaymin",
+    "card_id": "sv5-13",
+    "attack": "Pinpoint Dive",
+    "damage": "",
+    "text": "This attack does 60 damage to 1 of your opponent's Benched Pokémon ex or Benched Pokémon V. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+  },
+  "Shaymin — Rear Kick": {
+    "pattern": "PURE_DAMAGE",
+    "card": "Shaymin",
+    "card_id": "sv5-13",
+    "attack": "Rear Kick",
+    "damage": "50",
+    "text": ""
+  },
+  "Cottonee — Triple Spin": {
+    "pattern": "FLIP_COINS_DAMAGE",
+    "card": "Cottonee",
+    "card_id": "sv5-14",
+    "attack": "Triple Spin",
+    "damage": "10×",
+    "text": "Flip 3 coins. This attack does 10 damage for each heads."
+  },
+  "Whimsicott — Seed Bomb": {
+    "pattern": "PURE_DAMAGE",
+    "card": "Whimsicott",
+    "card_id": "sv5-15",
+    "attack": "Seed Bomb",
+    "damage": "40",
+    "text": ""
+  },
+  "Deerling — Flop": {
+    "pattern": "PURE_DAMAGE",
+    "card": "Deerling",
+    "card_id": "sv5-165",
+    "attack": "Flop",
+    "damage": "10",
+    "text": ""
+  },
+  "Deerling — Leaf Litter Tackle": {
+    "pattern": "DAMAGE_DISCARD_SELF_ENERGY",
+    "card": "Deerling",
+    "card_id": "sv5-165",
+    "attack": "Leaf Litter Tackle",
+    "damage": "40",
+    "text": "Discard a Grass Energy from this Pokémon."
+  },
+  "Sawsbuck — Superpowered Horns": {
+    "pattern": "PURE_DAMAGE",
+    "card": "Sawsbuck",
+    "card_id": "sv5-166",
+    "attack": "Superpowered Horns",
+    "damage": "110",
+    "text": ""
+  },
+  "Grubbin — Flock": {
+    "pattern": "SEARCH_DECK_SPECIFIC_POKEMON_TO_BENCH",
+    "card": "Grubbin",
+    "card_id": "sv5-18",
+    "attack": "Flock",
+    "damage": "",
+    "text": "Search your deck for up to 2 Grubbin and put them onto your Bench. Then, shuffle your deck."
+  },
+  "Grubbin — Vise Grip": {
+    "pattern": "PURE_DAMAGE",
+    "card": "Grubbin",
+    "card_id": "sv5-18",
+    "attack": "Vise Grip",
+    "damage": "10",
+    "text": ""
+  },
+  "Dhelmise — Spinning Attack": {
+    "pattern": "PURE_DAMAGE",
+    "card": "Dhelmise",
+    "card_id": "sv5-19",
+    "attack": "Spinning Attack",
+    "damage": "30",
+    "text": ""
+  },
+  "Dhelmise — Steel Anchor": {
+    "pattern": "DAMAGE_CONDITIONAL_METAL_ON_BENCH",
+    "card": "Dhelmise",
+    "card_id": "sv5-19",
+    "attack": "Steel Anchor",
+    "damage": "80+",
+    "text": "If you have any Metal Pokémon on your Bench, this attack does 80 more damage."
+  },
+  "Bramblin — Spike Sting": {
+    "pattern": "PURE_DAMAGE",
+    "card": "Bramblin",
+    "card_id": "sv5-20",
+    "attack": "Spike Sting",
+    "damage": "30",
+    "text": ""
+  },
+  "Brambleghast — Powerful Needles": {
+    "pattern": "FLIP_PER_ENERGY_DAMAGE",
+    "card": "Brambleghast",
+    "card_id": "sv5-21",
+    "attack": "Powerful Needles",
+    "damage": "80×",
+    "text": "Flip a coin for each Energy attached to this Pokémon. This attack does 80 damage for each heads."
+  },
+  "Scovillain ex — Chili Snapper Bind": {
+    "pattern": "STATUS_BURN_CANT_RETREAT",
+    "card": "Scovillain ex",
+    "card_id": "sv5-22",
+    "attack": "Chili Snapper Bind",
+    "damage": "",
+    "text": "Your opponent's Active Pokémon is now Burned. During your opponent's next turn, that Pokémon can't retreat."
+  },
+  "Scovillain ex — Two-Headed Crushing": {
+    "pattern": "MILL_PLUS_DISCARD_HAND",
+    "card": "Scovillain ex",
+    "card_id": "sv5-22",
+    "attack": "Two-Headed Crushing",
+    "damage": "140",
+    "text": "Discard a random card from your opponent's hand. Discard the top card of your opponent's deck."
+  },
+  "Rellor — Slight Intrusion": {
+    "pattern": "DAMAGE_RECOIL_FIXED",
+    "card": "Rellor",
+    "card_id": "sv5-23",
+    "attack": "Slight Intrusion",
+    "damage": "30",
+    "text": "This Pokémon also does 10 damage to itself."
+  },
+  "Rabsca — Psychic": {
+    "pattern": "DAMAGE_SCALED_BY_OPPONENT_ENERGY",
+    "card": "Rabsca",
+    "card_id": "sv5-24",
+    "attack": "Psychic",
+    "damage": "10+",
+    "text": "This attack does 30 more damage for each Energy attached to your opponent's Active Pokémon."
+  },
+  "Iron Leaves ex — Prism Edge": {
+    "pattern": "DAMAGE_CANT_ATTACK_NEXT_TURN",
+    "card": "Iron Leaves ex",
+    "card_id": "sv5-213",
+    "attack": "Prism Edge",
+    "damage": "180",
+    "text": "During your next turn, this Pokémon can't attack."
+  },
+  "Ponyta — Charge Energy": {
+    "pattern": "SEARCH_DECK_ENERGY_TO_HAND",
+    "card": "Ponyta",
+    "card_id": "sv5-26",
+    "attack": "Charge Energy",
+    "damage": "",
+    "text": "Search your deck for a Basic Energy card, reveal it, and put it into your hand. Then, shuffle your deck."
+  },
+  "Ponyta — Flame Tail": {
+    "pattern": "PURE_DAMAGE",
+    "card": "Ponyta",
+    "card_id": "sv5-26",
+    "attack": "Flame Tail",
+    "damage": "20",
+    "text": ""
+  },
+  "Rapidash — Combustion": {
+    "pattern": "PURE_DAMAGE",
+    "card": "Rapidash",
+    "card_id": "sv5-27",
+    "attack": "Combustion",
+    "damage": "20",
+    "text": ""
+  },
+  "Rapidash — Inferno Onrush": {
+    "pattern": "DAMAGE_RECOIL_FIXED",
+    "card": "Rapidash",
+    "card_id": "sv5-27",
+    "attack": "Inferno Onrush",
+    "damage": "120",
+    "text": "This Pokémon also does 30 damage to itself."
+  },
+  "Slugma — Roasting Heat": {
+    "pattern": "DAMAGE_CONDITIONAL_OPPONENT_BURNED",
+    "card": "Slugma",
+    "card_id": "sv5-28",
+    "attack": "Roasting Heat",
+    "damage": "10+",
+    "text": "If your opponent's Active Pokémon is Burned, this attack does 40 more damage."
+  },
+  "Magcargo — Heat Blast": {
+    "pattern": "PURE_DAMAGE",
+    "card": "Magcargo",
+    "card_id": "sv5-29",
+    "attack": "Heat Blast",
+    "damage": "100",
+    "text": ""
+  },
+  "Victini — Flippity Flap": {
+    "pattern": "SHUFFLE_HAND_DRAW_6",
+    "card": "Victini",
+    "card_id": "sv5-30",
+    "attack": "Flippity Flap",
+    "damage": "",
+    "text": "Shuffle your hand into your deck. Then, draw 6 cards."
+  },
+  "Victini — Singe Off": {
+    "pattern": "DISCARD_OPPONENT_SPECIAL_ENERGY",
+    "card": "Victini",
+    "card_id": "sv5-30",
+    "attack": "Singe Off",
+    "damage": "30",
+    "text": "Discard a Special Energy from your opponent's Active Pokémon."
+  },
+  "Heatmor — Live Coal": {
+    "pattern": "PURE_DAMAGE",
+    "card": "Heatmor",
+    "card_id": "sv5-31",
+    "attack": "Live Coal",
+    "damage": "20",
+    "text": ""
+  },
+  "Heatmor — Licking Flames": {
+    "pattern": "DAMAGE_FLIP_DISCARD_SELF_ENERGY",
+    "card": "Heatmor",
+    "card_id": "sv5-31",
+    "attack": "Licking Flames",
+    "damage": "130",
+    "text": "Flip 3 coins. For each tails, discard an Energy from this Pokémon."
+  },
+  "Litten — Fake Out": {
+    "pattern": "FLIP_STATUS_PARALYSIS",
+    "card": "Litten",
+    "card_id": "sv5-167",
+    "attack": "Fake Out",
+    "damage": "10",
+    "text": "Flip a coin. If heads, your opponent's Active Pokémon is now Paralyzed."
+  },
+  "Torracat — Bite": {
+    "pattern": "PURE_DAMAGE",
+    "card": "Torracat",
+    "card_id": "sv5-33",
+    "attack": "Bite",
+    "damage": "30",
+    "text": ""
+  },
+  "Torracat — Flare Strike": {
+    "pattern": "DAMAGE_CANT_USE_NEXT_TURN",
+    "card": "Torracat",
+    "card_id": "sv5-33",
+    "attack": "Flare Strike",
+    "damage": "80",
+    "text": "During your next turn, this Pokémon can't use Flare Strike."
+  },
+  "Incineroar ex — Blaze Blast": {
+    "pattern": "STATUS_BURN",
+    "card": "Incineroar ex",
+    "card_id": "sv5-187",
+    "attack": "Blaze Blast",
+    "damage": "240",
+    "text": "Your opponent's Active Pokémon is now Burned."
+  },
+  "Turtonator — Spit-Out Shot": {
+    "pattern": "DAMAGE_SPREAD_ONE_BENCH",
+    "card": "Turtonator",
+    "card_id": "sv5-35",
+    "attack": "Spit-Out Shot",
+    "damage": "",
+    "text": "This attack does 40 damage to 1 of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+  },
+  "Turtonator — Steam Artillery": {
+    "pattern": "PURE_DAMAGE",
+    "card": "Turtonator",
+    "card_id": "sv5-35",
+    "attack": "Steam Artillery",
+    "damage": "100",
+    "text": ""
+  },
+  "Sizzlipede — Heat Dive": {
+    "pattern": "DAMAGE_RECOIL_FIXED",
+    "card": "Sizzlipede",
+    "card_id": "sv5-36",
+    "attack": "Heat Dive",
+    "damage": "30",
+    "text": "This Pokémon also does 10 damage to itself."
+  },
+  "Centiskorch — Singe": {
+    "pattern": "STATUS_BURN",
+    "card": "Centiskorch",
+    "card_id": "sv5-37",
+    "attack": "Singe",
+    "damage": "",
+    "text": "Your opponent's Active Pokémon is now Burned."
+  },
+  "Centiskorch — Charring Breath": {
+    "pattern": "DAMAGE_CONDITIONAL_REQUIRES_BURN",
+    "card": "Centiskorch",
+    "card_id": "sv5-37",
+    "attack": "Charring Breath",
+    "damage": "180",
+    "text": "If your opponent's Active Pokémon isn't Burned, this attack does nothing."
+  },
+  "Gouging Fire ex — Heat Blast": {
+    "pattern": "PURE_DAMAGE",
+    "card": "Gouging Fire ex",
+    "card_id": "sv5-214",
+    "attack": "Heat Blast",
+    "damage": "60",
+    "text": ""
+  },
+  "Gouging Fire ex — Blaze Blitz": {
+    "pattern": "COMPLEX_UNIQUE",
+    "card": "Gouging Fire ex",
+    "card_id": "sv5-214",
+    "attack": "Blaze Blitz",
+    "damage": "260",
+    "text": "This Pokémon can't use Blaze Blitz again until it leaves the Active Spot."
+  },
+  "Totodile — Big Bite": {
+    "pattern": "OPPONENT_CANT_RETREAT",
+    "card": "Totodile",
+    "card_id": "sv5-39",
+    "attack": "Big Bite",
+    "damage": "10",
+    "text": "During your opponent's next turn, the Defending Pokémon can't retreat."
+  },
+  "Croconaw — Reverse Thrust": {
+    "pattern": "DAMAGE_SELF_SWITCH",
+    "card": "Croconaw",
+    "card_id": "sv5-40",
+    "attack": "Reverse Thrust",
+    "damage": "30",
+    "text": "Switch this Pokémon with 1 of your Benched Pokémon."
+  },
+  "Feraligatr — Giant Wave": {
+    "pattern": "DAMAGE_CANT_USE_NEXT_TURN",
+    "card": "Feraligatr",
+    "card_id": "sv5-41",
+    "attack": "Giant Wave",
+    "damage": "160",
+    "text": "During your next turn, this Pokémon can't use Giant Wave."
+  },
+  "Carvanha — Wave Splash": {
+    "pattern": "PURE_DAMAGE",
+    "card": "Carvanha",
+    "card_id": "sv5-42",
+    "attack": "Wave Splash",
+    "damage": "30",
+    "text": ""
+  },
+  "Sharpedo — Chew Off": {
+    "pattern": "FLIP_DISCARD_OPPONENT_HAND",
+    "card": "Sharpedo",
+    "card_id": "sv5-43",
+    "attack": "Chew Off",
+    "damage": "50",
+    "text": "Flip 3 coins. For each heads, discard a random card from your opponent's hand."
+  },
+  "Sharpedo — Jet Headbutt": {
+    "pattern": "PURE_DAMAGE",
+    "card": "Sharpedo",
+    "card_id": "sv5-43",
+    "attack": "Jet Headbutt",
+    "damage": "100",
+    "text": ""
+  },
+  "Keldeo — Rapid Draw": {
+    "pattern": "DRAW_CARDS",
+    "card": "Keldeo",
+    "card_id": "sv5-44",
+    "attack": "Rapid Draw",
+    "damage": "20",
+    "text": "Draw 2 cards."
+  },
+  "Keldeo — Aqua Blade": {
+    "pattern": "PURE_DAMAGE",
+    "card": "Keldeo",
+    "card_id": "sv5-44",
+    "attack": "Aqua Blade",
+    "damage": "110",
+    "text": ""
+  },
+  "Snom — Powder Snow": {
+    "pattern": "STATUS_SLEEP",
+    "card": "Snom",
+    "card_id": "sv5-168",
+    "attack": "Powder Snow",
+    "damage": "10",
+    "text": "Your opponent's Active Pokémon is now Asleep."
+  },
+  "Frosmoth — Freezing Chill": {
+    "pattern": "OPPONENT_CANT_ATTACK",
+    "card": "Frosmoth",
+    "card_id": "sv5-46",
+    "attack": "Freezing Chill",
+    "damage": "100",
+    "text": "During your opponent's next turn, the Defending Pokémon can't attack."
+  },
+  "Wiglett — Lucky Find": {
+    "pattern": "SEARCH_DECK_ITEM_TO_HAND",
+    "card": "Wiglett",
+    "card_id": "sv5-47",
+    "attack": "Lucky Find",
+    "damage": "",
+    "text": "Search your deck for an Item card, reveal it, and put it into your hand. Then, shuffle your deck."
+  },
+  "Wiglett — Aqua Bomb": {
+    "pattern": "DAMAGE_RECOIL_FIXED",
+    "card": "Wiglett",
+    "card_id": "sv5-47",
+    "attack": "Aqua Bomb",
+    "damage": "40",
+    "text": "This Pokémon also does 20 damage to itself."
+  },
+  "Finizen — Rain Splash": {
+    "pattern": "PURE_DAMAGE",
+    "card": "Finizen",
+    "card_id": "sv5-48",
+    "attack": "Rain Splash",
+    "damage": "10",
+    "text": ""
+  },
+  "Finizen — Sharp Fin": {
+    "pattern": "PURE_DAMAGE",
+    "card": "Finizen",
+    "card_id": "sv5-48",
+    "attack": "Sharp Fin",
+    "damage": "50",
+    "text": ""
+  },
+  "Palafin — Vanguard Punch": {
+    "pattern": "DAMAGE_RECOIL_SCALED_BY_SELF_COUNTERS",
+    "card": "Palafin",
+    "card_id": "sv5-49",
+    "attack": "Vanguard Punch",
+    "damage": "130",
+    "text": "This Pokémon also does 10 damage to itself for each damage counter on it."
+  },
+  "Palafin — Double Hit": {
+    "pattern": "FLIP_COINS_DAMAGE",
+    "card": "Palafin",
+    "card_id": "sv5-49",
+    "attack": "Double Hit",
+    "damage": "90×",
+    "text": "Flip 2 coins. This attack does 90 damage for each heads."
+  },
+  "Walking Wake ex — Catharsis Roar": {
+    "pattern": "DAMAGE_CONDITIONAL_SPECIAL_CONDITION",
+    "card": "Walking Wake ex",
+    "card_id": "sv5-215",
+    "attack": "Catharsis Roar",
+    "damage": "120+",
+    "text": "If your opponent's Active Pokémon is affected by a Special Condition, this attack does 120 more damage."
+  },
+  "Pikachu — Random Spark": {
+    "pattern": "DAMAGE_SPREAD_ONE_BENCH",
+    "card": "Pikachu",
+    "card_id": "sv5-51",
+    "attack": "Random Spark",
+    "damage": "",
+    "text": "This attack does 10 damage to 1 of your opponent's Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+  },
+  "Raichu — Collateral Bolts": {
+    "pattern": "DAMAGE_ALL_DAMAGED_POKEMON",
+    "card": "Raichu",
+    "card_id": "sv5-52",
+    "attack": "Collateral Bolts",
+    "damage": "",
+    "text": "This attack does 50 damage to each Pokémon that has any damage counters on it (both yours and your opponent's), except for this Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+  },
+  "Raichu — Electric Ball": {
+    "pattern": "PURE_DAMAGE",
+    "card": "Raichu",
+    "card_id": "sv5-52",
+    "attack": "Electric Ball",
+    "damage": "120",
+    "text": ""
+  },
+  "Electabuzz — Chop": {
+    "pattern": "PURE_DAMAGE",
+    "card": "Electabuzz",
+    "card_id": "sv5-53",
+    "attack": "Chop",
+    "damage": "20",
+    "text": ""
+  },
+  "Electabuzz — Electric Punch": {
+    "pattern": "PURE_DAMAGE",
+    "card": "Electabuzz",
+    "card_id": "sv5-53",
+    "attack": "Electric Punch",
+    "damage": "50",
+    "text": ""
+  },
+  "Electivire — Short-Circuit Knuckle": {
+    "pattern": "DAMAGE_CONDITIONAL_OPPONENT_TYPE_IN_PLAY",
+    "card": "Electivire",
+    "card_id": "sv5-54",
+    "attack": "Short-Circuit Knuckle",
+    "damage": "40+",
+    "text": "If your opponent has any Water Pokémon in play, this attack does 120 more damage."
+  },
+  "Electivire — Electroslug": {
+    "pattern": "PURE_DAMAGE",
+    "card": "Electivire",
+    "card_id": "sv5-54",
+    "attack": "Electroslug",
+    "damage": "140",
+    "text": ""
+  },
+  "Charjabug — Static Shock": {
+    "pattern": "PURE_DAMAGE",
+    "card": "Charjabug",
+    "card_id": "sv5-169",
+    "attack": "Static Shock",
+    "damage": "60",
+    "text": ""
+  },
+  "Vikavolt — Mach Bolt": {
+    "pattern": "PURE_DAMAGE",
+    "card": "Vikavolt",
+    "card_id": "sv5-56",
+    "attack": "Mach Bolt",
+    "damage": "50",
+    "text": ""
+  },
+  "Vikavolt — Circuit Cannon": {
+    "pattern": "DAMAGE_SCALED_BY_SPECIFIC_BENCH",
+    "card": "Vikavolt",
+    "card_id": "sv5-56",
+    "attack": "Circuit Cannon",
+    "damage": "120+",
+    "text": "This attack does 80 more damage for each of your Benched Charjabug."
+  },
+  "Zeraora — Shocking Knuckle": {
+    "pattern": "FLIP_STATUS_PARALYSIS",
+    "card": "Zeraora",
+    "card_id": "sv5-57",
+    "attack": "Shocking Knuckle",
+    "damage": "20",
+    "text": "Flip a coin. If heads, your opponent's Active Pokémon is now Paralyzed."
+  },
+  "Zeraora — Strong Volt": {
+    "pattern": "COMPLEX_UNIQUE",
+    "card": "Zeraora",
+    "card_id": "sv5-57",
+    "attack": "Strong Volt",
+    "damage": "120",
+    "text": "Discard an Energy from this Pokémon."
+  },
+  "Yamper — Whimsy Tackle": {
+    "pattern": "FLIP_OR_NOTHING",
+    "card": "Yamper",
+    "card_id": "sv5-58",
+    "attack": "Whimsy Tackle",
+    "damage": "20",
+    "text": "Flip a coin. If tails, this attack does nothing."
+  },
+  "Boltund — Electrifying Dash": {
+    "pattern": "SEARCH_DECK_ATTACH_ENERGY",
+    "card": "Boltund",
+    "card_id": "sv5-59",
+    "attack": "Electrifying Dash",
+    "damage": "50",
+    "text": "Search your deck for up to 2 Basic Lightning Energy cards and attach them to your Benched Pokémon in any way you like. Then, shuffle your deck."
+  },
+  "Wugtrio ex — Tricolor Pump": {
+    "pattern": "DAMAGE_SPREAD_ONE_BENCH",
+    "card": "Wugtrio ex",
+    "card_id": "sv5-190",
+    "attack": "Tricolor Pump",
+    "damage": "",
+    "text": "Discard up to 3 Energy cards from your hand. This attack does 60 damage to 1 of your opponent's Pokémon for each Energy card you discarded in this way. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+  },
+  "Wugtrio ex — Numbing Hold": {
+    "pattern": "OPPONENT_CANT_RETREAT",
+    "card": "Wugtrio ex",
+    "card_id": "sv5-190",
+    "attack": "Numbing Hold",
+    "damage": "120",
+    "text": "During your opponent's next turn, the Defending Pokémon can't retreat."
+  },
+  "Iron Hands — Volt Wave": {
+    "pattern": "FLIP_STATUS_PARALYSIS",
+    "card": "Iron Hands",
+    "card_id": "sv5-61",
+    "attack": "Volt Wave",
+    "damage": "30",
+    "text": "Flip a coin. If heads, your opponent's Active Pokémon is now Paralyzed."
+  },
+  "Iron Hands — Superalloy Hands": {
+    "pattern": "DAMAGE_CONDITIONAL_VS_EX_V",
+    "card": "Iron Hands",
+    "card_id": "sv5-61",
+    "attack": "Superalloy Hands",
+    "damage": "80+",
+    "text": "If your opponent's Active Pokémon is a Pokémon ex or Pokémon V, this attack does 80 more damage."
+  },
+  "Iron Thorns — Destructo-Press": {
+    "pattern": "COMPLEX_UNIQUE",
+    "card": "Iron Thorns",
+    "card_id": "sv5-62",
+    "attack": "Destructo-Press",
+    "damage": "70×",
+    "text": "Reveal the top 5 cards of your deck. This attack does 70 damage for each Future card you find there. Then, discard those Future cards and shuffle the other cards back into your deck."
+  },
+  "Iron Thorns — Megaton Lariat": {
+    "pattern": "PURE_DAMAGE",
+    "card": "Iron Thorns",
+    "card_id": "sv5-62",
+    "attack": "Megaton Lariat",
+    "damage": "140",
+    "text": ""
+  },
+  "Mr. Mime — Look-Alike Show": {
+    "pattern": "COPY_OPPONENT_SUPPORTER",
+    "card": "Mr. Mime",
+    "card_id": "sv5-63",
+    "attack": "Look-Alike Show",
+    "damage": "",
+    "text": "Your opponent reveals their hand. You may use the effect of a Supporter card you find there as the effect of this attack."
+  },
+  "Mr. Mime — Eerie Wave": {
+    "pattern": "STATUS_CONFUSE",
+    "card": "Mr. Mime",
+    "card_id": "sv5-63",
+    "attack": "Eerie Wave",
+    "damage": "20",
+    "text": "Your opponent's Active Pokémon is now Confused."
+  },
+  "Marill — Ball Roll": {
+    "pattern": "FLIP_UNTIL_TAILS_DAMAGE",
+    "card": "Marill",
+    "card_id": "sv5-64",
+    "attack": "Ball Roll",
+    "damage": "10×",
+    "text": "Flip a coin until you get tails. This attack does 10 damage for each heads."
+  },
+  "Marill — Magical Shot": {
+    "pattern": "PURE_DAMAGE",
+    "card": "Marill",
+    "card_id": "sv5-64",
+    "attack": "Magical Shot",
+    "damage": "40",
+    "text": ""
+  },
+  "Azumarill — Play Rough": {
+    "pattern": "FLIP_BONUS_DAMAGE",
+    "card": "Azumarill",
+    "card_id": "sv5-65",
+    "attack": "Play Rough",
+    "damage": "30+",
+    "text": "Flip a coin. If heads, this attack does 30 more damage."
+  },
+  "Azumarill — Power Tackle": {
+    "pattern": "DAMAGE_CANT_ATTACK_NEXT_TURN",
+    "card": "Azumarill",
+    "card_id": "sv5-65",
+    "attack": "Power Tackle",
+    "damage": "140",
+    "text": "During your next turn, this Pokémon can't attack."
+  },
+  "Girafarig — Psychic Assault": {
+    "pattern": "DAMAGE_SCALED_BY_OPPONENT_DAMAGE_COUNTERS",
+    "card": "Girafarig",
+    "card_id": "sv5-66",
+    "attack": "Psychic Assault",
+    "damage": "20+",
+    "text": "This attack does 10 more damage for each damage counter on your opponent's Active Pokémon."
+  },
+  "Latias — Allure": {
+    "pattern": "DRAW_CARDS",
+    "card": "Latias",
+    "card_id": "sv5-67",
+    "attack": "Allure",
+    "damage": "",
+    "text": "Draw 2 cards."
+  },
+  "Latias — Lagoon Flight": {
+    "pattern": "PURE_DAMAGE",
+    "card": "Latias",
+    "card_id": "sv5-67",
+    "attack": "Lagoon Flight",
+    "damage": "60",
+    "text": ""
+  },
+  "Bronzor — Mirror Attack": {
+    "pattern": "DAMAGE_CONDITIONAL_VS_TYPE",
+    "card": "Bronzor",
+    "card_id": "sv5-170",
+    "attack": "Mirror Attack",
+    "damage": "10+",
+    "text": "If your opponent's Active Pokémon is a Psychic Pokémon, this attack does 30 more damage."
+  },
+  "Bronzong — Evolution Jammer": {
+    "pattern": "OPPONENT_CANT_EVOLVE",
+    "card": "Bronzong",
+    "card_id": "sv5-69",
+    "attack": "Evolution Jammer",
+    "damage": "30",
+    "text": "During your opponent's next turn, they can't play any Pokémon from their hand to evolve their Pokémon."
+  },
+  "Bronzong — Super Psy Bolt": {
+    "pattern": "PURE_DAMAGE",
+    "card": "Bronzong",
+    "card_id": "sv5-69",
+    "attack": "Super Psy Bolt",
+    "damage": "100",
+    "text": ""
+  },
+  "Solosis — Surprise Attack": {
+    "pattern": "FLIP_OR_NOTHING",
+    "card": "Solosis",
+    "card_id": "sv5-70",
+    "attack": "Surprise Attack",
+    "damage": "30",
+    "text": "Flip a coin. If tails, this attack does nothing."
+  },
+  "Duosion — Double Trick": {
+    "pattern": "FLIP_COINS_DAMAGE",
+    "card": "Duosion",
+    "card_id": "sv5-71",
+    "attack": "Double Trick",
+    "damage": "30×",
+    "text": "Flip 2 coins. This attack does 30 damage for each heads."
+  },
+  "Reuniclus — Summoning Gate": {
+    "pattern": "LOOK_TOP_CARDS_BENCH_POKEMON",
+    "card": "Reuniclus",
+    "card_id": "sv5-171",
+    "attack": "Summoning Gate",
+    "damage": "",
+    "text": "Look at the top 8 cards of your deck. You may put any number of Pokémon you find there onto your Bench. Shuffle the other cards back into your deck."
+  },
+  "Reuniclus — Brain Shake": {
+    "pattern": "STATUS_CONFUSE",
+    "card": "Reuniclus",
+    "card_id": "sv5-171",
+    "attack": "Brain Shake",
+    "damage": "100",
+    "text": "Your opponent's Active Pokémon is now Confused."
+  },
+  "Elgyem — Hide": {
+    "pattern": "FLIP_PREVENT_DAMAGE_TO_SELF",
+    "card": "Elgyem",
+    "card_id": "sv5-73",
+    "attack": "Hide",
+    "damage": "",
+    "text": "Flip a coin. If heads, during your opponent's next turn, prevent all damage from and effects of attacks done to this Pokémon."
+  },
+  "Beheeyem — Cosmic Beatdown": {
+    "pattern": "DAMAGE_SCALED_BY_OWN_POKEMON_COUNT",
+    "card": "Beheeyem",
+    "card_id": "sv5-74",
+    "attack": "Cosmic Beatdown",
+    "damage": "20×",
+    "text": "This attack does 20 damage for each of your Pokémon in play."
+  },
+  "Cutiefly — Mini Drain": {
+    "pattern": "DAMAGE_HEAL_SELF",
+    "card": "Cutiefly",
+    "card_id": "sv5-172",
+    "attack": "Mini Drain",
+    "damage": "10",
+    "text": "Heal 10 damage from this Pokémon."
+  },
+  "Ribombee — Plentiful Pollen": {
+    "pattern": "SETUP_NEXT_TURN_EXTRA_PRIZE",
+    "card": "Ribombee",
+    "card_id": "sv5-76",
+    "attack": "Plentiful Pollen",
+    "damage": "30",
+    "text": "During your next turn, if the Defending Pokémon is Knocked Out, take 2 more Prize cards."
+  },
+  "Scream Tail — Supportive Singing": {
+    "pattern": "HEAL_BENCHED_POKEMON",
+    "card": "Scream Tail",
+    "card_id": "sv5-77",
+    "attack": "Supportive Singing",
+    "damage": "",
+    "text": "Heal 100 damage from 1 of your Benched Ancient Pokémon."
+  },
+  "Scream Tail — Hyper Voice": {
+    "pattern": "PURE_DAMAGE",
+    "card": "Scream Tail",
+    "card_id": "sv5-77",
+    "attack": "Hyper Voice",
+    "damage": "40",
+    "text": ""
+  },
+  "Flutter Mane — Hex Hurl": {
+    "pattern": "DAMAGE_COUNTERS_SPREAD_BENCH",
+    "card": "Flutter Mane",
+    "card_id": "sv5-78",
+    "attack": "Hex Hurl",
+    "damage": "90",
+    "text": "Put 2 damage counters on your opponent's Benched Pokémon in any way you like."
+  },
+  "Iron Valiant — Gemini Laser": {
+    "pattern": "DAMAGE_PLUS_ONE_BENCH",
+    "card": "Iron Valiant",
+    "card_id": "sv5-79",
+    "attack": "Gemini Laser",
+    "damage": "20",
+    "text": "This attack also does 20 damage to 1 of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+  },
+  "Iron Valiant — Zen Blade": {
+    "pattern": "DAMAGE_CANT_USE_NEXT_TURN",
+    "card": "Iron Valiant",
+    "card_id": "sv5-79",
+    "attack": "Zen Blade",
+    "damage": "120",
+    "text": "During your next turn, this Pokémon can't use Zen Blade."
+  },
+  "Iron Valiant — Calculation": {
+    "pattern": "LOOK_TOP_CARDS_REORDER",
+    "card": "Iron Valiant",
+    "card_id": "sv5-80",
+    "attack": "Calculation",
+    "damage": "",
+    "text": "Look at the top 4 cards of your deck and put them back in any order."
+  },
+  "Iron Valiant — Majestic Sword": {
+    "pattern": "DAMAGE_CONDITIONAL_FUTURE_SUPPORTER",
+    "card": "Iron Valiant",
+    "card_id": "sv5-80",
+    "attack": "Majestic Sword",
+    "damage": "100+",
+    "text": "If you played a Future Supporter card from your hand during this turn, this attack does 100 more damage."
+  },
+  "Iron Crown ex — Twin Shotels": {
+    "pattern": "DAMAGE_TWO_TARGETS",
+    "card": "Iron Crown ex",
+    "card_id": "sv5-216",
+    "attack": "Twin Shotels",
+    "damage": "",
+    "text": "This attack does 50 damage to 2 of your opponent's Pokémon. This attack's damage isn't affected by Weakness or Resistance, or by any effects on those Pokémon."
+  },
+  "Meditite — Slap": {
+    "pattern": "PURE_DAMAGE",
+    "card": "Meditite",
+    "card_id": "sv5-82",
+    "attack": "Slap",
+    "damage": "10",
+    "text": ""
+  },
+  "Meditite — Kick": {
+    "pattern": "PURE_DAMAGE",
+    "card": "Meditite",
+    "card_id": "sv5-82",
+    "attack": "Kick",
+    "damage": "30",
+    "text": ""
+  },
+  "Medicham — Low Sweep": {
+    "pattern": "PURE_DAMAGE",
+    "card": "Medicham",
+    "card_id": "sv5-83",
+    "attack": "Low Sweep",
+    "damage": "40",
+    "text": ""
+  },
+  "Medicham — High Jump Kick": {
+    "pattern": "PURE_DAMAGE",
+    "card": "Medicham",
+    "card_id": "sv5-83",
+    "attack": "High Jump Kick",
+    "damage": "110",
+    "text": ""
+  },
+  "Relicanth — Razor Fin": {
+    "pattern": "PURE_DAMAGE",
+    "card": "Relicanth",
+    "card_id": "sv5-173",
+    "attack": "Razor Fin",
+    "damage": "30",
+    "text": ""
+  },
+  "Drilbur — Sand Spray": {
+    "pattern": "PURE_DAMAGE",
+    "card": "Drilbur",
+    "card_id": "sv5-85",
+    "attack": "Sand Spray",
+    "damage": "20",
+    "text": ""
+  },
+  "Excadrill — Mud Shot": {
+    "pattern": "PURE_DAMAGE",
+    "card": "Excadrill",
+    "card_id": "sv5-174",
+    "attack": "Mud Shot",
+    "damage": "20",
+    "text": ""
+  },
+  "Excadrill — Wild Tackle": {
+    "pattern": "DAMAGE_RECOIL_FIXED",
+    "card": "Excadrill",
+    "card_id": "sv5-174",
+    "attack": "Wild Tackle",
+    "damage": "180",
+    "text": "This Pokémon also does 50 damage to itself."
+  },
+  "Golett — Iron Defense": {
+    "pattern": "FLIP_PREVENT_DAMAGE_TO_SELF",
+    "card": "Golett",
+    "card_id": "sv5-87",
+    "attack": "Iron Defense",
+    "damage": "",
+    "text": "Flip a coin. If heads, during your opponent's next turn, prevent all damage done to this Pokémon by attacks."
+  },
+  "Golett — Punch": {
+    "pattern": "PURE_DAMAGE",
+    "card": "Golett",
+    "card_id": "sv5-87",
+    "attack": "Punch",
+    "damage": "40",
+    "text": ""
+  },
+  "Golurk — Iron Defense": {
+    "pattern": "FLIP_PREVENT_DAMAGE_TO_SELF",
+    "card": "Golurk",
+    "card_id": "sv5-88",
+    "attack": "Iron Defense",
+    "damage": "",
+    "text": "Flip a coin. If heads, during your opponent's next turn, prevent all damage done to this Pokémon by attacks."
+  },
+  "Golurk — Fighting Fist": {
+    "pattern": "DAMAGE_CONDITIONAL_VS_EX_V",
+    "card": "Golurk",
+    "card_id": "sv5-88",
+    "attack": "Fighting Fist",
+    "damage": "120+",
+    "text": "If your opponent's Active Pokémon is a Pokémon ex or Pokémon V, this attack does 120 more damage."
+  },
+  "Rockruff — Paw Shake Punch": {
+    "pattern": "PURE_DAMAGE",
+    "card": "Rockruff",
+    "card_id": "sv5-89",
+    "attack": "Paw Shake Punch",
+    "damage": "10",
+    "text": ""
+  },
+  "Lycanroc — Turbo Edge": {
+    "pattern": "ATTACH_ENERGY_FROM_DISCARD",
+    "card": "Lycanroc",
+    "card_id": "sv5-90",
+    "attack": "Turbo Edge",
+    "damage": "50",
+    "text": "Attach up to 2 Basic Fighting Energy cards from your discard pile to your Benched Pokémon in any way you like."
+  },
+  "Mudbray — Smash Kick": {
+    "pattern": "PURE_DAMAGE",
+    "card": "Mudbray",
+    "card_id": "sv5-91",
+    "attack": "Smash Kick",
+    "damage": "10",
+    "text": ""
+  },
+  "Mudbray — Mud-Slap": {
+    "pattern": "PURE_DAMAGE",
+    "card": "Mudbray",
+    "card_id": "sv5-91",
+    "attack": "Mud-Slap",
+    "damage": "50",
+    "text": ""
+  },
+  "Mudsdale — Mud Stock": {
+    "pattern": "ATTACH_ENERGY_FROM_DISCARD",
+    "card": "Mudsdale",
+    "card_id": "sv5-175",
+    "attack": "Mud Stock",
+    "damage": "",
+    "text": "Attach a Basic Fighting Energy card from your discard pile to each of your Benched Pokémon."
+  },
+  "Mudsdale — High Horsepower": {
+    "pattern": "DAMAGE_RECOIL_FIXED",
+    "card": "Mudsdale",
+    "card_id": "sv5-175",
+    "attack": "High Horsepower",
+    "damage": "140",
+    "text": "This Pokémon also does 40 damage to itself."
+  },
+  "Rolycoly — Rolling Tackle": {
+    "pattern": "PURE_DAMAGE",
+    "card": "Rolycoly",
+    "card_id": "sv5-93",
+    "attack": "Rolling Tackle",
+    "damage": "10",
+    "text": ""
+  },
+  "Rolycoly — Power Gem": {
+    "pattern": "PURE_DAMAGE",
+    "card": "Rolycoly",
+    "card_id": "sv5-93",
+    "attack": "Power Gem",
+    "damage": "30",
+    "text": ""
+  },
+  "Carkol — Knock Away": {
+    "pattern": "FLIP_BONUS_DAMAGE",
+    "card": "Carkol",
+    "card_id": "sv5-94",
+    "attack": "Knock Away",
+    "damage": "20+",
+    "text": "Flip a coin. If heads, this attack does 40 more damage."
+  },
+  "Carkol — Boulder Crush": {
+    "pattern": "PURE_DAMAGE",
+    "card": "Carkol",
+    "card_id": "sv5-94",
+    "attack": "Boulder Crush",
+    "damage": "80",
+    "text": ""
+  },
+  "Coalossal — Gatling Tar": {
+    "pattern": "DAMAGE_SCALED_BY_OWN_ENERGY_TYPE",
+    "card": "Coalossal",
+    "card_id": "sv5-95",
+    "attack": "Gatling Tar",
+    "damage": "40+",
+    "text": "This attack does 80 more damage for each Fire Energy attached to this Pokémon."
+  },
+  "Coalossal — Cragalanche": {
+    "pattern": "MILL_OPPONENT_DECK",
+    "card": "Coalossal",
+    "card_id": "sv5-95",
+    "attack": "Cragalanche",
+    "damage": "150",
+    "text": "Discard the top 2 cards of your opponent's deck."
+  },
+  "Great Tusk — Lunge Out": {
+    "pattern": "PURE_DAMAGE",
+    "card": "Great Tusk",
+    "card_id": "sv5-96",
+    "attack": "Lunge Out",
+    "damage": "30",
+    "text": ""
+  },
+  "Great Tusk — Wrathful Charge": {
+    "pattern": "DAMAGE_CONDITIONAL_BENCH_DAMAGED",
+    "card": "Great Tusk",
+    "card_id": "sv5-96",
+    "attack": "Wrathful Charge",
+    "damage": "80+",
+    "text": "If your Benched Pokémon have any damage counters on them, this attack does 80 more damage."
+  },
+  "Great Tusk — Land Collapse": {
+    "pattern": "COMPLEX_UNIQUE",
+    "card": "Great Tusk",
+    "card_id": "sv5-97",
+    "attack": "Land Collapse",
+    "damage": "",
+    "text": "Discard the top card of your opponent's deck. If you played an Ancient Supporter card from your hand during this turn, discard 3 more cards in this way."
+  },
+  "Great Tusk — Giant Tusk": {
+    "pattern": "PURE_DAMAGE",
+    "card": "Great Tusk",
+    "card_id": "sv5-97",
+    "attack": "Giant Tusk",
+    "damage": "160",
+    "text": ""
+  },
+  "Sandy Shocks — Magnetic Burst": {
+    "pattern": "DAMAGE_CONDITIONAL_ENERGY_IN_PLAY",
+    "card": "Sandy Shocks",
+    "card_id": "sv5-98",
+    "attack": "Magnetic Burst",
+    "damage": "20+",
+    "text": "If you have 3 or more Energy in play, this attack does 70 more damage. This attack's damage isn't affected by Weakness."
+  },
+  "Sandy Shocks — Power Gem": {
+    "pattern": "PURE_DAMAGE",
+    "card": "Sandy Shocks",
+    "card_id": "sv5-98",
+    "attack": "Power Gem",
+    "damage": "60",
+    "text": ""
+  },
+  "Iron Boulder ex — Repulsor Axe": {
+    "pattern": "RETALIATION_DAMAGE_COUNTERS",
+    "card": "Iron Boulder ex",
+    "card_id": "sv5-217",
+    "attack": "Repulsor Axe",
+    "damage": "60",
+    "text": "During your opponent's next turn, if this Pokémon is damaged by an attack (even if it is Knocked Out), put 8 damage counters on the Attacking Pokémon."
+  },
+  "Iron Boulder ex — Power Stomp": {
+    "pattern": "DAMAGE_DISCARD_SELF_ENERGY",
+    "card": "Iron Boulder ex",
+    "card_id": "sv5-217",
+    "attack": "Power Stomp",
+    "damage": "200",
+    "text": "Discard 2 Energy from this Pokémon."
+  },
+  "Ekans — Poison Blend": {
+    "pattern": "STATUS_CONFUSE_POISON",
+    "card": "Ekans",
+    "card_id": "sv5-100",
+    "attack": "Poison Blend",
+    "damage": "",
+    "text": "Flip a coin. If heads, your opponent's Active Pokémon is now Confused and Poisoned."
+  },
+  "Ekans — Bite": {
+    "pattern": "PURE_DAMAGE",
+    "card": "Ekans",
+    "card_id": "sv5-100",
+    "attack": "Bite",
+    "damage": "30",
+    "text": ""
+  },
+  "Arbok — Panic Poison": {
+    "pattern": "STATUS_BURN_CONFUSE_POISON",
+    "card": "Arbok",
+    "card_id": "sv5-176",
+    "attack": "Panic Poison",
+    "damage": "",
+    "text": "Your opponent's Active Pokémon is now Burned, Confused, and Poisoned."
+  },
+  "Arbok — Darkness Fang": {
+    "pattern": "PURE_DAMAGE",
+    "card": "Arbok",
+    "card_id": "sv5-176",
+    "attack": "Darkness Fang",
+    "damage": "70",
+    "text": ""
+  },
+  "Gastly — Mysterious Beam": {
+    "pattern": "FLIP_DISCARD_OPPONENT_ENERGY",
+    "card": "Gastly",
+    "card_id": "sv5-177",
+    "attack": "Mysterious Beam",
+    "damage": "",
+    "text": "Flip a coin. If heads, discard an Energy from your opponent's Active Pokémon."
+  },
+  "Gastly — Suffocating Gas": {
+    "pattern": "PURE_DAMAGE",
+    "card": "Gastly",
+    "card_id": "sv5-177",
+    "attack": "Suffocating Gas",
+    "damage": "30",
+    "text": ""
+  },
+  "Haunter — Super Poison Breath": {
+    "pattern": "STATUS_POISON",
+    "card": "Haunter",
+    "card_id": "sv5-103",
+    "attack": "Super Poison Breath",
+    "damage": "30",
+    "text": "Your opponent's Active Pokémon is now Poisoned."
+  },
+  "Gengar ex — Tricky Steps": {
+    "pattern": "MOVE_OPPONENT_ENERGY",
+    "card": "Gengar ex",
+    "card_id": "sv5-193",
+    "attack": "Tricky Steps",
+    "damage": "160",
+    "text": "You may move an Energy from your opponent's Active Pokémon to 1 of their Benched Pokémon."
+  },
+  "Poochyena — Gnaw Off": {
+    "pattern": "FLIP_BONUS_DAMAGE",
+    "card": "Poochyena",
+    "card_id": "sv5-105",
+    "attack": "Gnaw Off",
+    "damage": "30+",
+    "text": "Flip a coin. If heads, this attack does 20 more damage."
+  },
+  "Mightyena — Kick Away": {
+    "pattern": "FORCE_SWITCH_OPPONENT_CHOICE",
+    "card": "Mightyena",
+    "card_id": "sv5-106",
+    "attack": "Kick Away",
+    "damage": "50",
+    "text": "Switch out your opponent's Active Pokémon to the Bench. (Your opponent chooses the new Active Pokémon.)"
+  },
+  "Mightyena — Sharp Fang": {
+    "pattern": "PURE_DAMAGE",
+    "card": "Mightyena",
+    "card_id": "sv5-106",
+    "attack": "Sharp Fang",
+    "damage": "130",
+    "text": ""
+  },
+  "Sableye — Claw Slash": {
+    "pattern": "PURE_DAMAGE",
+    "card": "Sableye",
+    "card_id": "sv5-107",
+    "attack": "Claw Slash",
+    "damage": "20",
+    "text": ""
+  },
+  "Sableye — Damage Collection": {
+    "pattern": "MOVE_OPPONENT_DAMAGE_COUNTERS",
+    "card": "Sableye",
+    "card_id": "sv5-107",
+    "attack": "Damage Collection",
+    "damage": "",
+    "text": "You may move any number of damage counters from your opponent's Benched Pokémon to their Active Pokémon."
+  },
+  "Farigiraf ex — Dirty Beam": {
+    "pattern": "DAMAGE_PLUS_ONE_BENCH",
+    "card": "Farigiraf ex",
+    "card_id": "sv5-194",
+    "attack": "Dirty Beam",
+    "damage": "160",
+    "text": "This attack also does 30 damage to 1 of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+  },
+  "Roaring Moon — Vengeance Fletching": {
+    "pattern": "DAMAGE_SCALED_BY_DISCARD_PILE",
+    "card": "Roaring Moon",
+    "card_id": "sv5-109",
+    "attack": "Vengeance Fletching",
+    "damage": "70+",
+    "text": "This attack does 10 more damage for each Ancient card in your discard pile."
+  },
+  "Roaring Moon — Speed Wing": {
+    "pattern": "PURE_DAMAGE",
+    "card": "Roaring Moon",
+    "card_id": "sv5-109",
+    "attack": "Speed Wing",
+    "damage": "120",
+    "text": ""
+  },
+  "Forretress — Spike Cannon": {
+    "pattern": "FLIP_COINS_DAMAGE",
+    "card": "Forretress",
+    "card_id": "sv5-110",
+    "attack": "Spike Cannon",
+    "damage": "30×",
+    "text": "Flip 3 coins. This attack does 30 damage for each heads."
+  },
+  "Forretress — Steel Tackle": {
+    "pattern": "DAMAGE_RECOIL_FIXED",
+    "card": "Forretress",
+    "card_id": "sv5-110",
+    "attack": "Steel Tackle",
+    "damage": "130",
+    "text": "This Pokémon also does 40 damage to itself."
+  },
+  "Scizor ex — Steel Wing": {
+    "pattern": "DAMAGE_REDUCE_SELF_NEXT_TURN",
+    "card": "Scizor ex",
+    "card_id": "sv5-195",
+    "attack": "Steel Wing",
+    "damage": "70",
+    "text": "During your opponent's next turn, this Pokémon takes 50 less damage from attacks (after applying Weakness and Resistance)."
+  },
+  "Scizor ex — Cross Breaker": {
+    "pattern": "DISCARD_SELF_ENERGY_SCALED_DAMAGE",
+    "card": "Scizor ex",
+    "card_id": "sv5-195",
+    "attack": "Cross Breaker",
+    "damage": "120×",
+    "text": "Discard up to 2 Metal Energy from this Pokémon. This attack does 120 damage for each card you discarded in this way."
+  },
+  "Mawile — Invite and Strike": {
+    "pattern": "FORCE_SWITCH_OPPONENT",
+    "card": "Mawile",
+    "card_id": "sv5-112",
+    "attack": "Invite and Strike",
+    "damage": "",
+    "text": "Switch in 1 of your opponent's Benched Pokémon to the Active Spot. This attack does 30 damage to the new Active Pokémon."
+  },
+  "Mawile — Sharp Fang": {
+    "pattern": "PURE_DAMAGE",
+    "card": "Mawile",
+    "card_id": "sv5-112",
+    "attack": "Sharp Fang",
+    "damage": "100",
+    "text": ""
+  },
+  "Beldum — Dig Claws": {
+    "pattern": "PURE_DAMAGE",
+    "card": "Beldum",
+    "card_id": "sv5-113",
+    "attack": "Dig Claws",
+    "damage": "10",
+    "text": ""
+  },
+  "Beldum — Iron Tackle": {
+    "pattern": "DAMAGE_RECOIL_FIXED",
+    "card": "Beldum",
+    "card_id": "sv5-113",
+    "attack": "Iron Tackle",
+    "damage": "50",
+    "text": "This Pokémon also does 10 damage to itself."
+  },
+  "Metang — Beam": {
+    "pattern": "PURE_DAMAGE",
+    "card": "Metang",
+    "card_id": "sv5-114",
+    "attack": "Beam",
+    "damage": "60",
+    "text": ""
+  },
+  "Metagross — Meteor Mash": {
+    "pattern": "SETUP_NEXT_TURN_BONUS_DAMAGE",
+    "card": "Metagross",
+    "card_id": "sv5-178",
+    "attack": "Meteor Mash",
+    "damage": "60",
+    "text": "During your next turn, this Pokémon's Meteor Mash attack does 60 more damage (before applying Weakness and Resistance)."
+  },
+  "Metagross — Luster Blast": {
+    "pattern": "DAMAGE_DISCARD_SELF_ENERGY",
+    "card": "Metagross",
+    "card_id": "sv5-178",
+    "attack": "Luster Blast",
+    "damage": "200",
+    "text": "Discard 2 Energy from this Pokémon."
+  },
+  "Meltan — Headbutt": {
+    "pattern": "PURE_DAMAGE",
+    "card": "Meltan",
+    "card_id": "sv5-179",
+    "attack": "Headbutt",
+    "damage": "50",
+    "text": ""
+  },
+  "Melmetal — Hammer In": {
+    "pattern": "PURE_DAMAGE",
+    "card": "Melmetal",
+    "card_id": "sv5-117",
+    "attack": "Hammer In",
+    "damage": "120",
+    "text": ""
+  },
+  "Melmetal — Iron Bash": {
+    "pattern": "PURE_DAMAGE",
+    "card": "Melmetal",
+    "card_id": "sv5-117",
+    "attack": "Iron Bash",
+    "damage": "230",
+    "text": ""
+  },
+  "Iron Treads — Wheel Pass": {
+    "pattern": "DAMAGE_MOVE_SELF_ENERGY_TO_BENCH",
+    "card": "Iron Treads",
+    "card_id": "sv5-118",
+    "attack": "Wheel Pass",
+    "damage": "60",
+    "text": "Move an Energy from this Pokémon to 1 of your Benched Pokémon."
+  },
+  "Koraidon — Primordial Beatdown": {
+    "pattern": "DAMAGE_SCALED_BY_OWN_POKEMON_COUNT",
+    "card": "Koraidon",
+    "card_id": "sv5-119",
+    "attack": "Primordial Beatdown",
+    "damage": "30×",
+    "text": "This attack does 30 damage for each of your Ancient Pokémon in play."
+  },
+  "Koraidon — Shred": {
+    "pattern": "DAMAGE_IGNORE_EFFECTS",
+    "card": "Koraidon",
+    "card_id": "sv5-119",
+    "attack": "Shred",
+    "damage": "130",
+    "text": "This attack's damage isn't affected by any effects on your opponent's Active Pokémon."
+  },
+  "Koraidon ex — Retribution Strike": {
+    "pattern": "DAMAGE_SCALED_BY_SELF_DAMAGE_COUNTERS",
+    "card": "Koraidon ex",
+    "card_id": "sv5-120",
+    "attack": "Retribution Strike",
+    "damage": "20+",
+    "text": "This attack does 10 more damage for each damage counter on this Pokémon."
+  },
+  "Koraidon ex — Kaiser Tackle": {
+    "pattern": "DAMAGE_RECOIL_FIXED",
+    "card": "Koraidon ex",
+    "card_id": "sv5-120",
+    "attack": "Kaiser Tackle",
+    "damage": "280",
+    "text": "This Pokémon also does 60 damage to itself."
+  },
+  "Miraidon — Peak Acceleration": {
+    "pattern": "SEARCH_DECK_ATTACH_ENERGY",
+    "card": "Miraidon",
+    "card_id": "sv5-121",
+    "attack": "Peak Acceleration",
+    "damage": "40",
+    "text": "Search your deck for up to 2 Basic Energy cards and attach them to your Future Pokémon in any way you like. Then, shuffle your deck."
+  },
+  "Miraidon — Sparking Strike": {
+    "pattern": "PURE_DAMAGE",
+    "card": "Miraidon",
+    "card_id": "sv5-121",
+    "attack": "Sparking Strike",
+    "damage": "160",
+    "text": ""
+  },
+  "Miraidon ex — Repulsion Bolt": {
+    "pattern": "DAMAGE_CONDITIONAL_OPPONENT_DAMAGED",
+    "card": "Miraidon ex",
+    "card_id": "sv5-122",
+    "attack": "Repulsion Bolt",
+    "damage": "60+",
+    "text": "If your opponent's Active Pokémon already has any damage counters on it, this attack does 100 more damage."
+  },
+  "Miraidon ex — Cyber Drive": {
+    "pattern": "DAMAGE_CANT_USE_NEXT_TURN",
+    "card": "Miraidon ex",
+    "card_id": "sv5-122",
+    "attack": "Cyber Drive",
+    "damage": "220",
+    "text": "During your next turn, this Pokémon can't use Cyber Drive."
+  },
+  "Raging Bolt ex — Burst Roar": {
+    "pattern": "DISCARD_HAND_DRAW_6",
+    "card": "Raging Bolt ex",
+    "card_id": "sv5-218",
+    "attack": "Burst Roar",
+    "damage": "",
+    "text": "Discard your hand and draw 6 cards."
+  },
+  "Raging Bolt ex — Bellowing Thunder": {
+    "pattern": "DAMAGE_SCALED_BY_DISCARDED_ENERGY",
+    "card": "Raging Bolt ex",
+    "card_id": "sv5-218",
+    "attack": "Bellowing Thunder",
+    "damage": "70×",
+    "text": "You may discard any amount of Basic Energy from your Pokémon. This attack does 70 damage for each card you discarded in this way."
+  },
+  "Lickitung — Tongue Pull": {
+    "pattern": "OPPONENT_REVEAL_BENCH_BASICS",
+    "card": "Lickitung",
+    "card_id": "sv5-180",
+    "attack": "Tongue Pull",
+    "damage": "",
+    "text": "Your opponent reveals their hand. Put up to 2 Basic Pokémon you find there onto your opponent's Bench."
+  },
+  "Lickitung — Strength": {
+    "pattern": "PURE_DAMAGE",
+    "card": "Lickitung",
+    "card_id": "sv5-180",
+    "attack": "Strength",
+    "damage": "50",
+    "text": ""
+  },
+  "Lickilicky — Body Slam": {
+    "pattern": "FLIP_STATUS_PARALYSIS",
+    "card": "Lickilicky",
+    "card_id": "sv5-125",
+    "attack": "Body Slam",
+    "damage": "50",
+    "text": "Flip a coin. If heads, your opponent's Active Pokémon is now Paralyzed."
+  },
+  "Lickilicky — Tonguenado": {
+    "pattern": "FLIP_COINS_DAMAGE",
+    "card": "Lickilicky",
+    "card_id": "sv5-125",
+    "attack": "Tonguenado",
+    "damage": "70×",
+    "text": "Flip 4 coins. This attack does 70 damage for each heads."
+  },
+  "Hoothoot — Silent Wing": {
+    "pattern": "OPPONENT_REVEAL_HAND",
+    "card": "Hoothoot",
+    "card_id": "sv5-126",
+    "attack": "Silent Wing",
+    "damage": "20",
+    "text": "Your opponent reveals their hand."
+  },
+  "Noctowl — Talon Hunt": {
+    "pattern": "SEARCH_DECK_ANY_2_TO_HAND",
+    "card": "Noctowl",
+    "card_id": "sv5-127",
+    "attack": "Talon Hunt",
+    "damage": "70",
+    "text": "You may search your deck for up to 2 cards and put them into your hand. Then, shuffle your deck."
+  },
+  "Dunsparce — Gnaw": {
+    "pattern": "PURE_DAMAGE",
+    "card": "Dunsparce",
+    "card_id": "sv5-128",
+    "attack": "Gnaw",
+    "damage": "10",
+    "text": ""
+  },
+  "Dunsparce — Dig": {
+    "pattern": "FLIP_PREVENT_DAMAGE_TO_SELF",
+    "card": "Dunsparce",
+    "card_id": "sv5-128",
+    "attack": "Dig",
+    "damage": "30",
+    "text": "Flip a coin. If heads, during your opponent's next turn, prevent all damage from and effects of attacks done to this Pokémon."
+  },
+  "Dudunsparce — Land Crush": {
+    "pattern": "PURE_DAMAGE",
+    "card": "Dudunsparce",
+    "card_id": "sv5-129",
+    "attack": "Land Crush",
+    "damage": "90",
+    "text": ""
+  },
+  "Skitty — Call for Family": {
+    "pattern": "SEARCH_DECK_ONE_BASIC_TO_BENCH",
+    "card": "Skitty",
+    "card_id": "sv5-130",
+    "attack": "Call for Family",
+    "damage": "",
+    "text": "Search your deck for a Basic Pokémon and put it onto your Bench. Then, shuffle your deck."
+  },
+  "Skitty — Tackle": {
+    "pattern": "PURE_DAMAGE",
+    "card": "Skitty",
+    "card_id": "sv5-130",
+    "attack": "Tackle",
+    "damage": "20",
+    "text": ""
+  },
+  "Delcatty — Tail Trickery": {
+    "pattern": "STATUS_CONFUSE",
+    "card": "Delcatty",
+    "card_id": "sv5-131",
+    "attack": "Tail Trickery",
+    "damage": "30",
+    "text": "Your opponent's Active Pokémon is now Confused."
+  },
+  "Delcatty — Energy Blender": {
+    "pattern": "MOVE_OWN_ENERGY_ANY",
+    "card": "Delcatty",
+    "card_id": "sv5-131",
+    "attack": "Energy Blender",
+    "damage": "110",
+    "text": "You may move any amount of Energy from your Pokémon to your other Pokémon in any way you like."
+  },
+  "Chatot — A Cappella": {
+    "pattern": "SEARCH_DECK_BASICS_TO_BENCH",
+    "card": "Chatot",
+    "card_id": "sv5-181",
+    "attack": "A Cappella",
+    "damage": "",
+    "text": "Search your deck for up to 3 Basic Pokémon and put them onto your Bench. Then, shuffle your deck."
+  },
+  "Chatot — Gust": {
+    "pattern": "PURE_DAMAGE",
+    "card": "Chatot",
+    "card_id": "sv5-181",
+    "attack": "Gust",
+    "damage": "20",
+    "text": ""
+  },
+  "Pidove — Gust": {
+    "pattern": "PURE_DAMAGE",
+    "card": "Pidove",
+    "card_id": "sv5-133",
+    "attack": "Gust",
+    "damage": "10",
+    "text": ""
+  },
+  "Tranquill — Speed Dive": {
+    "pattern": "PURE_DAMAGE",
+    "card": "Tranquill",
+    "card_id": "sv5-134",
+    "attack": "Speed Dive",
+    "damage": "20",
+    "text": ""
+  },
+  "Tranquill — Jet Wing": {
+    "pattern": "DAMAGE_CANT_ATTACK_NEXT_TURN",
+    "card": "Tranquill",
+    "card_id": "sv5-134",
+    "attack": "Jet Wing",
+    "damage": "70",
+    "text": "During your next turn, this Pokémon can't attack."
+  },
+  "Unfezant — Opposing Winds": {
+    "pattern": "BOUNCE_OPPONENT_ENERGY",
+    "card": "Unfezant",
+    "card_id": "sv5-135",
+    "attack": "Opposing Winds",
+    "damage": "70",
+    "text": "You may put 2 Energy attached to your opponent's Active Pokémon into their hand."
+  },
+  "Unfezant — Boundless Power": {
+    "pattern": "DAMAGE_CANT_ATTACK_NEXT_TURN",
+    "card": "Unfezant",
+    "card_id": "sv5-135",
+    "attack": "Boundless Power",
+    "damage": "180",
+    "text": "During your next turn, this Pokémon can't attack."
+  },
+  "Minccino — Beat": {
+    "pattern": "PURE_DAMAGE",
+    "card": "Minccino",
+    "card_id": "sv5-182",
+    "attack": "Beat",
+    "damage": "10",
+    "text": ""
+  },
+  "Minccino — Cleaning Up": {
+    "pattern": "DISCARD_OPPONENT_TOOLS",
+    "card": "Minccino",
+    "card_id": "sv5-182",
+    "attack": "Cleaning Up",
+    "damage": "",
+    "text": "Discard up to 2 Pokémon Tools from your opponent's Pokémon."
+  },
+  "Cinccino — Gentle Slap": {
+    "pattern": "PURE_DAMAGE",
+    "card": "Cinccino",
+    "card_id": "sv5-183",
+    "attack": "Gentle Slap",
+    "damage": "30",
+    "text": ""
+  },
+  "Cinccino — Special Roll": {
+    "pattern": "DAMAGE_SCALED_BY_SPECIAL_ENERGY",
+    "card": "Cinccino",
+    "card_id": "sv5-183",
+    "attack": "Special Roll",
+    "damage": "70×",
+    "text": "This attack does 70 damage for each Special Energy card attached to this Pokémon."
+  },
+  "Drampa — Gentle Slap": {
+    "pattern": "PURE_DAMAGE",
+    "card": "Drampa",
+    "card_id": "sv5-184",
+    "attack": "Gentle Slap",
+    "damage": "20",
+    "text": ""
+  },
+  "Drampa — Raging Cannon": {
+    "pattern": "DAMAGE_CONDITIONAL_ALL_BENCH_DAMAGED",
+    "card": "Drampa",
+    "card_id": "sv5-184",
+    "attack": "Raging Cannon",
+    "damage": "100+",
+    "text": "If all of your Benched Pokémon have at least 1 damage counter on them, this attack does 120 more damage."
+  },
+  "Iron Jugulis — Blasting Wind": {
+    "pattern": "PURE_DAMAGE",
+    "card": "Iron Jugulis",
+    "card_id": "sv5-139",
+    "attack": "Blasting Wind",
+    "damage": "110",
+    "text": ""
+  }
+}

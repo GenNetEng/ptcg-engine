@@ -1,0 +1,2514 @@
+{
+  "PURE_DAMAGE": {
+    "count": 97,
+    "coverage_pct": 32.8,
+    "description": "",
+    "sample_text": "",
+    "attacks": [
+      {
+        "card": "Scyther",
+        "attack": "Cut Up",
+        "damage": "10",
+        "text": ""
+      },
+      {
+        "card": "Pineco",
+        "attack": "Ram",
+        "damage": "50",
+        "text": ""
+      },
+      {
+        "card": "Seedot",
+        "attack": "Hang Down",
+        "damage": "20",
+        "text": ""
+      },
+      {
+        "card": "Nuzleaf",
+        "attack": "Corkscrew Punch",
+        "damage": "20",
+        "text": ""
+      },
+      {
+        "card": "Shroomish",
+        "attack": "Seed Bomb",
+        "damage": "20",
+        "text": ""
+      },
+      {
+        "card": "Breloom",
+        "attack": "Punch",
+        "damage": "30",
+        "text": ""
+      },
+      {
+        "card": "Roselia",
+        "attack": "Leaf Step",
+        "damage": "10",
+        "text": ""
+      },
+      {
+        "card": "Turtwig",
+        "attack": "Leafage",
+        "damage": "30",
+        "text": ""
+      },
+      {
+        "card": "Grotle",
+        "attack": "Cut",
+        "damage": "20",
+        "text": ""
+      },
+      {
+        "card": "Shaymin",
+        "attack": "Rear Kick",
+        "damage": "50",
+        "text": ""
+      },
+      {
+        "card": "Whimsicott",
+        "attack": "Seed Bomb",
+        "damage": "40",
+        "text": ""
+      },
+      {
+        "card": "Deerling",
+        "attack": "Flop",
+        "damage": "10",
+        "text": ""
+      },
+      {
+        "card": "Sawsbuck",
+        "attack": "Superpowered Horns",
+        "damage": "110",
+        "text": ""
+      },
+      {
+        "card": "Grubbin",
+        "attack": "Vise Grip",
+        "damage": "10",
+        "text": ""
+      },
+      {
+        "card": "Dhelmise",
+        "attack": "Spinning Attack",
+        "damage": "30",
+        "text": ""
+      },
+      {
+        "card": "Bramblin",
+        "attack": "Spike Sting",
+        "damage": "30",
+        "text": ""
+      },
+      {
+        "card": "Ponyta",
+        "attack": "Flame Tail",
+        "damage": "20",
+        "text": ""
+      },
+      {
+        "card": "Rapidash",
+        "attack": "Combustion",
+        "damage": "20",
+        "text": ""
+      },
+      {
+        "card": "Magcargo",
+        "attack": "Heat Blast",
+        "damage": "100",
+        "text": ""
+      },
+      {
+        "card": "Heatmor",
+        "attack": "Live Coal",
+        "damage": "20",
+        "text": ""
+      },
+      {
+        "card": "Torracat",
+        "attack": "Bite",
+        "damage": "30",
+        "text": ""
+      },
+      {
+        "card": "Turtonator",
+        "attack": "Steam Artillery",
+        "damage": "100",
+        "text": ""
+      },
+      {
+        "card": "Gouging Fire ex",
+        "attack": "Heat Blast",
+        "damage": "60",
+        "text": ""
+      },
+      {
+        "card": "Carvanha",
+        "attack": "Wave Splash",
+        "damage": "30",
+        "text": ""
+      },
+      {
+        "card": "Sharpedo",
+        "attack": "Jet Headbutt",
+        "damage": "100",
+        "text": ""
+      },
+      {
+        "card": "Keldeo",
+        "attack": "Aqua Blade",
+        "damage": "110",
+        "text": ""
+      },
+      {
+        "card": "Finizen",
+        "attack": "Rain Splash",
+        "damage": "10",
+        "text": ""
+      },
+      {
+        "card": "Finizen",
+        "attack": "Sharp Fin",
+        "damage": "50",
+        "text": ""
+      },
+      {
+        "card": "Raichu",
+        "attack": "Electric Ball",
+        "damage": "120",
+        "text": ""
+      },
+      {
+        "card": "Electabuzz",
+        "attack": "Chop",
+        "damage": "20",
+        "text": ""
+      },
+      {
+        "card": "Electabuzz",
+        "attack": "Electric Punch",
+        "damage": "50",
+        "text": ""
+      },
+      {
+        "card": "Electivire",
+        "attack": "Electroslug",
+        "damage": "140",
+        "text": ""
+      },
+      {
+        "card": "Charjabug",
+        "attack": "Static Shock",
+        "damage": "60",
+        "text": ""
+      },
+      {
+        "card": "Vikavolt",
+        "attack": "Mach Bolt",
+        "damage": "50",
+        "text": ""
+      },
+      {
+        "card": "Iron Thorns",
+        "attack": "Megaton Lariat",
+        "damage": "140",
+        "text": ""
+      },
+      {
+        "card": "Marill",
+        "attack": "Magical Shot",
+        "damage": "40",
+        "text": ""
+      },
+      {
+        "card": "Latias",
+        "attack": "Lagoon Flight",
+        "damage": "60",
+        "text": ""
+      },
+      {
+        "card": "Bronzong",
+        "attack": "Super Psy Bolt",
+        "damage": "100",
+        "text": ""
+      },
+      {
+        "card": "Scream Tail",
+        "attack": "Hyper Voice",
+        "damage": "40",
+        "text": ""
+      },
+      {
+        "card": "Meditite",
+        "attack": "Slap",
+        "damage": "10",
+        "text": ""
+      },
+      {
+        "card": "Meditite",
+        "attack": "Kick",
+        "damage": "30",
+        "text": ""
+      },
+      {
+        "card": "Medicham",
+        "attack": "Low Sweep",
+        "damage": "40",
+        "text": ""
+      },
+      {
+        "card": "Medicham",
+        "attack": "High Jump Kick",
+        "damage": "110",
+        "text": ""
+      },
+      {
+        "card": "Relicanth",
+        "attack": "Razor Fin",
+        "damage": "30",
+        "text": ""
+      },
+      {
+        "card": "Drilbur",
+        "attack": "Sand Spray",
+        "damage": "20",
+        "text": ""
+      },
+      {
+        "card": "Excadrill",
+        "attack": "Mud Shot",
+        "damage": "20",
+        "text": ""
+      },
+      {
+        "card": "Golett",
+        "attack": "Punch",
+        "damage": "40",
+        "text": ""
+      },
+      {
+        "card": "Rockruff",
+        "attack": "Paw Shake Punch",
+        "damage": "10",
+        "text": ""
+      },
+      {
+        "card": "Mudbray",
+        "attack": "Smash Kick",
+        "damage": "10",
+        "text": ""
+      },
+      {
+        "card": "Mudbray",
+        "attack": "Mud-Slap",
+        "damage": "50",
+        "text": ""
+      },
+      {
+        "card": "Rolycoly",
+        "attack": "Rolling Tackle",
+        "damage": "10",
+        "text": ""
+      },
+      {
+        "card": "Rolycoly",
+        "attack": "Power Gem",
+        "damage": "30",
+        "text": ""
+      },
+      {
+        "card": "Carkol",
+        "attack": "Boulder Crush",
+        "damage": "80",
+        "text": ""
+      },
+      {
+        "card": "Great Tusk",
+        "attack": "Lunge Out",
+        "damage": "30",
+        "text": ""
+      },
+      {
+        "card": "Great Tusk",
+        "attack": "Giant Tusk",
+        "damage": "160",
+        "text": ""
+      },
+      {
+        "card": "Sandy Shocks",
+        "attack": "Power Gem",
+        "damage": "60",
+        "text": ""
+      },
+      {
+        "card": "Ekans",
+        "attack": "Bite",
+        "damage": "30",
+        "text": ""
+      },
+      {
+        "card": "Arbok",
+        "attack": "Darkness Fang",
+        "damage": "70",
+        "text": ""
+      },
+      {
+        "card": "Gastly",
+        "attack": "Suffocating Gas",
+        "damage": "30",
+        "text": ""
+      },
+      {
+        "card": "Mightyena",
+        "attack": "Sharp Fang",
+        "damage": "130",
+        "text": ""
+      },
+      {
+        "card": "Sableye",
+        "attack": "Claw Slash",
+        "damage": "20",
+        "text": ""
+      },
+      {
+        "card": "Roaring Moon",
+        "attack": "Speed Wing",
+        "damage": "120",
+        "text": ""
+      },
+      {
+        "card": "Mawile",
+        "attack": "Sharp Fang",
+        "damage": "100",
+        "text": ""
+      },
+      {
+        "card": "Beldum",
+        "attack": "Dig Claws",
+        "damage": "10",
+        "text": ""
+      },
+      {
+        "card": "Metang",
+        "attack": "Beam",
+        "damage": "60",
+        "text": ""
+      },
+      {
+        "card": "Meltan",
+        "attack": "Headbutt",
+        "damage": "50",
+        "text": ""
+      },
+      {
+        "card": "Melmetal",
+        "attack": "Hammer In",
+        "damage": "120",
+        "text": ""
+      },
+      {
+        "card": "Melmetal",
+        "attack": "Iron Bash",
+        "damage": "230",
+        "text": ""
+      },
+      {
+        "card": "Miraidon",
+        "attack": "Sparking Strike",
+        "damage": "160",
+        "text": ""
+      },
+      {
+        "card": "Lickitung",
+        "attack": "Strength",
+        "damage": "50",
+        "text": ""
+      },
+      {
+        "card": "Dunsparce",
+        "attack": "Gnaw",
+        "damage": "10",
+        "text": ""
+      },
+      {
+        "card": "Dudunsparce",
+        "attack": "Land Crush",
+        "damage": "90",
+        "text": ""
+      },
+      {
+        "card": "Skitty",
+        "attack": "Tackle",
+        "damage": "20",
+        "text": ""
+      },
+      {
+        "card": "Chatot",
+        "attack": "Gust",
+        "damage": "20",
+        "text": ""
+      },
+      {
+        "card": "Pidove",
+        "attack": "Gust",
+        "damage": "10",
+        "text": ""
+      },
+      {
+        "card": "Tranquill",
+        "attack": "Speed Dive",
+        "damage": "20",
+        "text": ""
+      },
+      {
+        "card": "Minccino",
+        "attack": "Beat",
+        "damage": "10",
+        "text": ""
+      },
+      {
+        "card": "Cinccino",
+        "attack": "Gentle Slap",
+        "damage": "30",
+        "text": ""
+      },
+      {
+        "card": "Drampa",
+        "attack": "Gentle Slap",
+        "damage": "20",
+        "text": ""
+      },
+      {
+        "card": "Iron Jugulis",
+        "attack": "Blasting Wind",
+        "damage": "110",
+        "text": ""
+      },
+      {
+        "card": "Grotle",
+        "attack": "Cut",
+        "damage": "20",
+        "text": ""
+      },
+      {
+        "card": "Deerling",
+        "attack": "Flop",
+        "damage": "10",
+        "text": ""
+      },
+      {
+        "card": "Sawsbuck",
+        "attack": "Superpowered Horns",
+        "damage": "110",
+        "text": ""
+      },
+      {
+        "card": "Charjabug",
+        "attack": "Static Shock",
+        "damage": "60",
+        "text": ""
+      },
+      {
+        "card": "Relicanth",
+        "attack": "Razor Fin",
+        "damage": "30",
+        "text": ""
+      },
+      {
+        "card": "Excadrill",
+        "attack": "Mud Shot",
+        "damage": "20",
+        "text": ""
+      },
+      {
+        "card": "Arbok",
+        "attack": "Darkness Fang",
+        "damage": "70",
+        "text": ""
+      },
+      {
+        "card": "Gastly",
+        "attack": "Suffocating Gas",
+        "damage": "30",
+        "text": ""
+      },
+      {
+        "card": "Meltan",
+        "attack": "Headbutt",
+        "damage": "50",
+        "text": ""
+      },
+      {
+        "card": "Lickitung",
+        "attack": "Strength",
+        "damage": "50",
+        "text": ""
+      },
+      {
+        "card": "Chatot",
+        "attack": "Gust",
+        "damage": "20",
+        "text": ""
+      },
+      {
+        "card": "Minccino",
+        "attack": "Beat",
+        "damage": "10",
+        "text": ""
+      },
+      {
+        "card": "Cinccino",
+        "attack": "Gentle Slap",
+        "damage": "30",
+        "text": ""
+      },
+      {
+        "card": "Drampa",
+        "attack": "Gentle Slap",
+        "damage": "20",
+        "text": ""
+      },
+      {
+        "card": "Gouging Fire ex",
+        "attack": "Heat Blast",
+        "damage": "60",
+        "text": ""
+      },
+      {
+        "card": "Gouging Fire ex",
+        "attack": "Heat Blast",
+        "damage": "60",
+        "text": ""
+      },
+      {
+        "card": "Gouging Fire ex",
+        "attack": "Heat Blast",
+        "damage": "60",
+        "text": ""
+      }
+    ]
+  },
+  "DAMAGE_RECOIL_FIXED": {
+    "count": 11,
+    "coverage_pct": 3.7,
+    "description": "",
+    "sample_text": "This Pokémon also does 10 damage to itself.",
+    "attacks": [
+      {
+        "card": "Rellor",
+        "attack": "Slight Intrusion",
+        "damage": "30",
+        "text": "This Pokémon also does 10 damage to itself."
+      },
+      {
+        "card": "Rapidash",
+        "attack": "Inferno Onrush",
+        "damage": "120",
+        "text": "This Pokémon also does 30 damage to itself."
+      },
+      {
+        "card": "Sizzlipede",
+        "attack": "Heat Dive",
+        "damage": "30",
+        "text": "This Pokémon also does 10 damage to itself."
+      },
+      {
+        "card": "Wiglett",
+        "attack": "Aqua Bomb",
+        "damage": "40",
+        "text": "This Pokémon also does 20 damage to itself."
+      },
+      {
+        "card": "Excadrill",
+        "attack": "Wild Tackle",
+        "damage": "180",
+        "text": "This Pokémon also does 50 damage to itself."
+      },
+      {
+        "card": "Mudsdale",
+        "attack": "High Horsepower",
+        "damage": "140",
+        "text": "This Pokémon also does 40 damage to itself."
+      },
+      {
+        "card": "Forretress",
+        "attack": "Steel Tackle",
+        "damage": "130",
+        "text": "This Pokémon also does 40 damage to itself."
+      },
+      {
+        "card": "Beldum",
+        "attack": "Iron Tackle",
+        "damage": "50",
+        "text": "This Pokémon also does 10 damage to itself."
+      },
+      {
+        "card": "Koraidon ex",
+        "attack": "Kaiser Tackle",
+        "damage": "280",
+        "text": "This Pokémon also does 60 damage to itself."
+      },
+      {
+        "card": "Excadrill",
+        "attack": "Wild Tackle",
+        "damage": "180",
+        "text": "This Pokémon also does 50 damage to itself."
+      },
+      {
+        "card": "Mudsdale",
+        "attack": "High Horsepower",
+        "damage": "140",
+        "text": "This Pokémon also does 40 damage to itself."
+      }
+    ]
+  },
+  "DAMAGE_CANT_ATTACK_NEXT_TURN": {
+    "count": 8,
+    "coverage_pct": 2.7,
+    "description": "",
+    "sample_text": "During your next turn, this Pokémon can't attack.",
+    "attacks": [
+      {
+        "card": "Breloom",
+        "attack": "Knuckle Impact",
+        "damage": "120",
+        "text": "During your next turn, this Pokémon can't attack."
+      },
+      {
+        "card": "Iron Leaves ex",
+        "attack": "Prism Edge",
+        "damage": "180",
+        "text": "During your next turn, this Pokémon can't attack."
+      },
+      {
+        "card": "Azumarill",
+        "attack": "Power Tackle",
+        "damage": "140",
+        "text": "During your next turn, this Pokémon can't attack."
+      },
+      {
+        "card": "Tranquill",
+        "attack": "Jet Wing",
+        "damage": "70",
+        "text": "During your next turn, this Pokémon can't attack."
+      },
+      {
+        "card": "Unfezant",
+        "attack": "Boundless Power",
+        "damage": "180",
+        "text": "During your next turn, this Pokémon can't attack."
+      },
+      {
+        "card": "Iron Leaves ex",
+        "attack": "Prism Edge",
+        "damage": "180",
+        "text": "During your next turn, this Pokémon can't attack."
+      },
+      {
+        "card": "Iron Leaves ex",
+        "attack": "Prism Edge",
+        "damage": "180",
+        "text": "During your next turn, this Pokémon can't attack."
+      },
+      {
+        "card": "Iron Leaves ex",
+        "attack": "Prism Edge",
+        "damage": "180",
+        "text": "During your next turn, this Pokémon can't attack."
+      }
+    ]
+  },
+  "DAMAGE_DISCARD_SELF_ENERGY": {
+    "count": 8,
+    "coverage_pct": 2.7,
+    "description": "",
+    "sample_text": "Discard a Grass Energy from this Pokémon.",
+    "attacks": [
+      {
+        "card": "Deerling",
+        "attack": "Leaf Litter Tackle",
+        "damage": "40",
+        "text": "Discard a Grass Energy from this Pokémon."
+      },
+      {
+        "card": "Iron Boulder ex",
+        "attack": "Power Stomp",
+        "damage": "200",
+        "text": "Discard 2 Energy from this Pokémon."
+      },
+      {
+        "card": "Metagross",
+        "attack": "Luster Blast",
+        "damage": "200",
+        "text": "Discard 2 Energy from this Pokémon."
+      },
+      {
+        "card": "Deerling",
+        "attack": "Leaf Litter Tackle",
+        "damage": "40",
+        "text": "Discard a Grass Energy from this Pokémon."
+      },
+      {
+        "card": "Metagross",
+        "attack": "Luster Blast",
+        "damage": "200",
+        "text": "Discard 2 Energy from this Pokémon."
+      },
+      {
+        "card": "Iron Boulder ex",
+        "attack": "Power Stomp",
+        "damage": "200",
+        "text": "Discard 2 Energy from this Pokémon."
+      },
+      {
+        "card": "Iron Boulder ex",
+        "attack": "Power Stomp",
+        "damage": "200",
+        "text": "Discard 2 Energy from this Pokémon."
+      },
+      {
+        "card": "Iron Boulder ex",
+        "attack": "Power Stomp",
+        "damage": "200",
+        "text": "Discard 2 Energy from this Pokémon."
+      }
+    ]
+  },
+  "FLIP_COINS_DAMAGE": {
+    "count": 7,
+    "coverage_pct": 2.4,
+    "description": "",
+    "sample_text": "Flip 3 coins. This attack does 30 damage for each heads.",
+    "attacks": [
+      {
+        "card": "Nuzleaf",
+        "attack": "Comet Slap",
+        "damage": "30×",
+        "text": "Flip 3 coins. This attack does 30 damage for each heads."
+      },
+      {
+        "card": "Shroomish",
+        "attack": "Double Headbutt",
+        "damage": "10×",
+        "text": "Flip 2 coins. This attack does 10 damage for each heads."
+      },
+      {
+        "card": "Cottonee",
+        "attack": "Triple Spin",
+        "damage": "10×",
+        "text": "Flip 3 coins. This attack does 10 damage for each heads."
+      },
+      {
+        "card": "Palafin",
+        "attack": "Double Hit",
+        "damage": "90×",
+        "text": "Flip 2 coins. This attack does 90 damage for each heads."
+      },
+      {
+        "card": "Duosion",
+        "attack": "Double Trick",
+        "damage": "30×",
+        "text": "Flip 2 coins. This attack does 30 damage for each heads."
+      },
+      {
+        "card": "Forretress",
+        "attack": "Spike Cannon",
+        "damage": "30×",
+        "text": "Flip 3 coins. This attack does 30 damage for each heads."
+      },
+      {
+        "card": "Lickilicky",
+        "attack": "Tonguenado",
+        "damage": "70×",
+        "text": "Flip 4 coins. This attack does 70 damage for each heads."
+      }
+    ]
+  },
+  "COMPLEX_UNIQUE": {
+    "count": 7,
+    "coverage_pct": 2.4,
+    "description": "",
+    "sample_text": "This Pokémon can't use Blaze Blitz again until it leaves the Active Spot.",
+    "attacks": [
+      {
+        "card": "Gouging Fire ex",
+        "attack": "Blaze Blitz",
+        "damage": "260",
+        "text": "This Pokémon can't use Blaze Blitz again until it leaves the Active Spot."
+      },
+      {
+        "card": "Zeraora",
+        "attack": "Strong Volt",
+        "damage": "120",
+        "text": "Discard an Energy from this Pokémon."
+      },
+      {
+        "card": "Iron Thorns",
+        "attack": "Destructo-Press",
+        "damage": "70×",
+        "text": "Reveal the top 5 cards of your deck. This attack does 70 damage for each Future card you find there. Then, discard those Future cards and shuffle the other cards back into your deck."
+      },
+      {
+        "card": "Great Tusk",
+        "attack": "Land Collapse",
+        "damage": "",
+        "text": "Discard the top card of your opponent's deck. If you played an Ancient Supporter card from your hand during this turn, discard 3 more cards in this way."
+      },
+      {
+        "card": "Gouging Fire ex",
+        "attack": "Blaze Blitz",
+        "damage": "260",
+        "text": "This Pokémon can't use Blaze Blitz again until it leaves the Active Spot."
+      },
+      {
+        "card": "Gouging Fire ex",
+        "attack": "Blaze Blitz",
+        "damage": "260",
+        "text": "This Pokémon can't use Blaze Blitz again until it leaves the Active Spot."
+      },
+      {
+        "card": "Gouging Fire ex",
+        "attack": "Blaze Blitz",
+        "damage": "260",
+        "text": "This Pokémon can't use Blaze Blitz again until it leaves the Active Spot."
+      }
+    ]
+  },
+  "DAMAGE_CANT_USE_NEXT_TURN": {
+    "count": 5,
+    "coverage_pct": 1.7,
+    "description": "",
+    "sample_text": "During your next turn, this Pokémon can't use Slashing Strike.",
+    "attacks": [
+      {
+        "card": "Scyther",
+        "attack": "Slashing Strike",
+        "damage": "60",
+        "text": "During your next turn, this Pokémon can't use Slashing Strike."
+      },
+      {
+        "card": "Torracat",
+        "attack": "Flare Strike",
+        "damage": "80",
+        "text": "During your next turn, this Pokémon can't use Flare Strike."
+      },
+      {
+        "card": "Feraligatr",
+        "attack": "Giant Wave",
+        "damage": "160",
+        "text": "During your next turn, this Pokémon can't use Giant Wave."
+      },
+      {
+        "card": "Iron Valiant",
+        "attack": "Zen Blade",
+        "damage": "120",
+        "text": "During your next turn, this Pokémon can't use Zen Blade."
+      },
+      {
+        "card": "Miraidon ex",
+        "attack": "Cyber Drive",
+        "damage": "220",
+        "text": "During your next turn, this Pokémon can't use Cyber Drive."
+      }
+    ]
+  },
+  "DAMAGE_REDUCE_SELF_NEXT_TURN": {
+    "count": 5,
+    "coverage_pct": 1.7,
+    "description": "",
+    "sample_text": "During your opponent's next turn, this Pokémon takes 30 less damage from attacks (after applying Weakness and Resistance).",
+    "attacks": [
+      {
+        "card": "Seedot",
+        "attack": "Rigidify",
+        "damage": "",
+        "text": "During your opponent's next turn, this Pokémon takes 30 less damage from attacks (after applying Weakness and Resistance)."
+      },
+      {
+        "card": "Grotle",
+        "attack": "Ramming Shell",
+        "damage": "50",
+        "text": "During your opponent's next turn, this Pokémon takes 20 less damage from attacks (after applying Weakness and Resistance)."
+      },
+      {
+        "card": "Scizor ex",
+        "attack": "Steel Wing",
+        "damage": "70",
+        "text": "During your opponent's next turn, this Pokémon takes 50 less damage from attacks (after applying Weakness and Resistance)."
+      },
+      {
+        "card": "Grotle",
+        "attack": "Ramming Shell",
+        "damage": "50",
+        "text": "During your opponent's next turn, this Pokémon takes 20 less damage from attacks (after applying Weakness and Resistance)."
+      },
+      {
+        "card": "Scizor ex",
+        "attack": "Steel Wing",
+        "damage": "70",
+        "text": "During your opponent's next turn, this Pokémon takes 50 less damage from attacks (after applying Weakness and Resistance)."
+      }
+    ]
+  },
+  "FLIP_STATUS_PARALYSIS": {
+    "count": 5,
+    "coverage_pct": 1.7,
+    "description": "",
+    "sample_text": "Flip a coin. If heads, your opponent's Active Pokémon is now Paralyzed.",
+    "attacks": [
+      {
+        "card": "Litten",
+        "attack": "Fake Out",
+        "damage": "10",
+        "text": "Flip a coin. If heads, your opponent's Active Pokémon is now Paralyzed."
+      },
+      {
+        "card": "Zeraora",
+        "attack": "Shocking Knuckle",
+        "damage": "20",
+        "text": "Flip a coin. If heads, your opponent's Active Pokémon is now Paralyzed."
+      },
+      {
+        "card": "Iron Hands",
+        "attack": "Volt Wave",
+        "damage": "30",
+        "text": "Flip a coin. If heads, your opponent's Active Pokémon is now Paralyzed."
+      },
+      {
+        "card": "Lickilicky",
+        "attack": "Body Slam",
+        "damage": "50",
+        "text": "Flip a coin. If heads, your opponent's Active Pokémon is now Paralyzed."
+      },
+      {
+        "card": "Litten",
+        "attack": "Fake Out",
+        "damage": "10",
+        "text": "Flip a coin. If heads, your opponent's Active Pokémon is now Paralyzed."
+      }
+    ]
+  },
+  "OPPONENT_CANT_RETREAT": {
+    "count": 4,
+    "coverage_pct": 1.4,
+    "description": "",
+    "sample_text": "During your opponent's next turn, the Defending Pokémon can't retreat.",
+    "attacks": [
+      {
+        "card": "Roserade",
+        "attack": "Bind Down",
+        "damage": "70",
+        "text": "During your opponent's next turn, the Defending Pokémon can't retreat."
+      },
+      {
+        "card": "Totodile",
+        "attack": "Big Bite",
+        "damage": "10",
+        "text": "During your opponent's next turn, the Defending Pokémon can't retreat."
+      },
+      {
+        "card": "Wugtrio ex",
+        "attack": "Numbing Hold",
+        "damage": "120",
+        "text": "During your opponent's next turn, the Defending Pokémon can't retreat."
+      },
+      {
+        "card": "Wugtrio ex",
+        "attack": "Numbing Hold",
+        "damage": "120",
+        "text": "During your opponent's next turn, the Defending Pokémon can't retreat."
+      }
+    ]
+  },
+  "DAMAGE_SCALED_BY_OWN_POKEMON_COUNT": {
+    "count": 4,
+    "coverage_pct": 1.4,
+    "description": "",
+    "sample_text": "This attack does 30 damage for each of your Grass Pokémon in play.",
+    "attacks": [
+      {
+        "card": "Torterra ex",
+        "attack": "Forest March",
+        "damage": "30×",
+        "text": "This attack does 30 damage for each of your Grass Pokémon in play."
+      },
+      {
+        "card": "Beheeyem",
+        "attack": "Cosmic Beatdown",
+        "damage": "20×",
+        "text": "This attack does 20 damage for each of your Pokémon in play."
+      },
+      {
+        "card": "Koraidon",
+        "attack": "Primordial Beatdown",
+        "damage": "30×",
+        "text": "This attack does 30 damage for each of your Ancient Pokémon in play."
+      },
+      {
+        "card": "Torterra ex",
+        "attack": "Forest March",
+        "damage": "30×",
+        "text": "This attack does 30 damage for each of your Grass Pokémon in play."
+      }
+    ]
+  },
+  "DAMAGE_HEAL_SELF": {
+    "count": 4,
+    "coverage_pct": 1.4,
+    "description": "",
+    "sample_text": "Heal 50 damage from this Pokémon.",
+    "attacks": [
+      {
+        "card": "Torterra ex",
+        "attack": "Jungle Hammer",
+        "damage": "150",
+        "text": "Heal 50 damage from this Pokémon."
+      },
+      {
+        "card": "Cutiefly",
+        "attack": "Mini Drain",
+        "damage": "10",
+        "text": "Heal 10 damage from this Pokémon."
+      },
+      {
+        "card": "Cutiefly",
+        "attack": "Mini Drain",
+        "damage": "10",
+        "text": "Heal 10 damage from this Pokémon."
+      },
+      {
+        "card": "Torterra ex",
+        "attack": "Jungle Hammer",
+        "damage": "150",
+        "text": "Heal 50 damage from this Pokémon."
+      }
+    ]
+  },
+  "DAMAGE_SPREAD_ONE_BENCH": {
+    "count": 4,
+    "coverage_pct": 1.4,
+    "description": "",
+    "sample_text": "This attack does 40 damage to 1 of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)",
+    "attacks": [
+      {
+        "card": "Turtonator",
+        "attack": "Spit-Out Shot",
+        "damage": "",
+        "text": "This attack does 40 damage to 1 of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      },
+      {
+        "card": "Pikachu",
+        "attack": "Random Spark",
+        "damage": "",
+        "text": "This attack does 10 damage to 1 of your opponent's Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      },
+      {
+        "card": "Wugtrio ex",
+        "attack": "Tricolor Pump",
+        "damage": "",
+        "text": "Discard up to 3 Energy cards from your hand. This attack does 60 damage to 1 of your opponent's Pokémon for each Energy card you discarded in this way. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      },
+      {
+        "card": "Wugtrio ex",
+        "attack": "Tricolor Pump",
+        "damage": "",
+        "text": "Discard up to 3 Energy cards from your hand. This attack does 60 damage to 1 of your opponent's Pokémon for each Energy card you discarded in this way. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ]
+  },
+  "DAMAGE_CONDITIONAL_SPECIAL_CONDITION": {
+    "count": 4,
+    "coverage_pct": 1.4,
+    "description": "",
+    "sample_text": "If your opponent's Active Pokémon is affected by a Special Condition, this attack does 120 more damage.",
+    "attacks": [
+      {
+        "card": "Walking Wake ex",
+        "attack": "Catharsis Roar",
+        "damage": "120+",
+        "text": "If your opponent's Active Pokémon is affected by a Special Condition, this attack does 120 more damage."
+      },
+      {
+        "card": "Walking Wake ex",
+        "attack": "Catharsis Roar",
+        "damage": "120+",
+        "text": "If your opponent's Active Pokémon is affected by a Special Condition, this attack does 120 more damage."
+      },
+      {
+        "card": "Walking Wake ex",
+        "attack": "Catharsis Roar",
+        "damage": "120+",
+        "text": "If your opponent's Active Pokémon is affected by a Special Condition, this attack does 120 more damage."
+      },
+      {
+        "card": "Walking Wake ex",
+        "attack": "Catharsis Roar",
+        "damage": "120+",
+        "text": "If your opponent's Active Pokémon is affected by a Special Condition, this attack does 120 more damage."
+      }
+    ]
+  },
+  "STATUS_CONFUSE": {
+    "count": 4,
+    "coverage_pct": 1.4,
+    "description": "",
+    "sample_text": "Your opponent's Active Pokémon is now Confused.",
+    "attacks": [
+      {
+        "card": "Mr. Mime",
+        "attack": "Eerie Wave",
+        "damage": "20",
+        "text": "Your opponent's Active Pokémon is now Confused."
+      },
+      {
+        "card": "Reuniclus",
+        "attack": "Brain Shake",
+        "damage": "100",
+        "text": "Your opponent's Active Pokémon is now Confused."
+      },
+      {
+        "card": "Delcatty",
+        "attack": "Tail Trickery",
+        "damage": "30",
+        "text": "Your opponent's Active Pokémon is now Confused."
+      },
+      {
+        "card": "Reuniclus",
+        "attack": "Brain Shake",
+        "damage": "100",
+        "text": "Your opponent's Active Pokémon is now Confused."
+      }
+    ]
+  },
+  "FLIP_PREVENT_DAMAGE_TO_SELF": {
+    "count": 4,
+    "coverage_pct": 1.4,
+    "description": "",
+    "sample_text": "Flip a coin. If heads, during your opponent's next turn, prevent all damage from and effects of attacks done to this Pokémon.",
+    "attacks": [
+      {
+        "card": "Elgyem",
+        "attack": "Hide",
+        "damage": "",
+        "text": "Flip a coin. If heads, during your opponent's next turn, prevent all damage from and effects of attacks done to this Pokémon."
+      },
+      {
+        "card": "Golett",
+        "attack": "Iron Defense",
+        "damage": "",
+        "text": "Flip a coin. If heads, during your opponent's next turn, prevent all damage done to this Pokémon by attacks."
+      },
+      {
+        "card": "Golurk",
+        "attack": "Iron Defense",
+        "damage": "",
+        "text": "Flip a coin. If heads, during your opponent's next turn, prevent all damage done to this Pokémon by attacks."
+      },
+      {
+        "card": "Dunsparce",
+        "attack": "Dig",
+        "damage": "30",
+        "text": "Flip a coin. If heads, during your opponent's next turn, prevent all damage from and effects of attacks done to this Pokémon."
+      }
+    ]
+  },
+  "DAMAGE_TWO_TARGETS": {
+    "count": 4,
+    "coverage_pct": 1.4,
+    "description": "",
+    "sample_text": "This attack does 50 damage to 2 of your opponent's Pokémon. This attack's damage isn't affected by Weakness or Resistance, or by any effects on those Pokémon.",
+    "attacks": [
+      {
+        "card": "Iron Crown ex",
+        "attack": "Twin Shotels",
+        "damage": "",
+        "text": "This attack does 50 damage to 2 of your opponent's Pokémon. This attack's damage isn't affected by Weakness or Resistance, or by any effects on those Pokémon."
+      },
+      {
+        "card": "Iron Crown ex",
+        "attack": "Twin Shotels",
+        "damage": "",
+        "text": "This attack does 50 damage to 2 of your opponent's Pokémon. This attack's damage isn't affected by Weakness or Resistance, or by any effects on those Pokémon."
+      },
+      {
+        "card": "Iron Crown ex",
+        "attack": "Twin Shotels",
+        "damage": "",
+        "text": "This attack does 50 damage to 2 of your opponent's Pokémon. This attack's damage isn't affected by Weakness or Resistance, or by any effects on those Pokémon."
+      },
+      {
+        "card": "Iron Crown ex",
+        "attack": "Twin Shotels",
+        "damage": "",
+        "text": "This attack does 50 damage to 2 of your opponent's Pokémon. This attack's damage isn't affected by Weakness or Resistance, or by any effects on those Pokémon."
+      }
+    ]
+  },
+  "RETALIATION_DAMAGE_COUNTERS": {
+    "count": 4,
+    "coverage_pct": 1.4,
+    "description": "",
+    "sample_text": "During your opponent's next turn, if this Pokémon is damaged by an attack (even if it is Knocked Out), put 8 damage counters on the Attacking Pokémon.",
+    "attacks": [
+      {
+        "card": "Iron Boulder ex",
+        "attack": "Repulsor Axe",
+        "damage": "60",
+        "text": "During your opponent's next turn, if this Pokémon is damaged by an attack (even if it is Knocked Out), put 8 damage counters on the Attacking Pokémon."
+      },
+      {
+        "card": "Iron Boulder ex",
+        "attack": "Repulsor Axe",
+        "damage": "60",
+        "text": "During your opponent's next turn, if this Pokémon is damaged by an attack (even if it is Knocked Out), put 8 damage counters on the Attacking Pokémon."
+      },
+      {
+        "card": "Iron Boulder ex",
+        "attack": "Repulsor Axe",
+        "damage": "60",
+        "text": "During your opponent's next turn, if this Pokémon is damaged by an attack (even if it is Knocked Out), put 8 damage counters on the Attacking Pokémon."
+      },
+      {
+        "card": "Iron Boulder ex",
+        "attack": "Repulsor Axe",
+        "damage": "60",
+        "text": "During your opponent's next turn, if this Pokémon is damaged by an attack (even if it is Knocked Out), put 8 damage counters on the Attacking Pokémon."
+      }
+    ]
+  },
+  "DISCARD_HAND_DRAW_6": {
+    "count": 4,
+    "coverage_pct": 1.4,
+    "description": "",
+    "sample_text": "Discard your hand and draw 6 cards.",
+    "attacks": [
+      {
+        "card": "Raging Bolt ex",
+        "attack": "Burst Roar",
+        "damage": "",
+        "text": "Discard your hand and draw 6 cards."
+      },
+      {
+        "card": "Raging Bolt ex",
+        "attack": "Burst Roar",
+        "damage": "",
+        "text": "Discard your hand and draw 6 cards."
+      },
+      {
+        "card": "Raging Bolt ex",
+        "attack": "Burst Roar",
+        "damage": "",
+        "text": "Discard your hand and draw 6 cards."
+      },
+      {
+        "card": "Raging Bolt ex",
+        "attack": "Burst Roar",
+        "damage": "",
+        "text": "Discard your hand and draw 6 cards."
+      }
+    ]
+  },
+  "DAMAGE_SCALED_BY_DISCARDED_ENERGY": {
+    "count": 4,
+    "coverage_pct": 1.4,
+    "description": "",
+    "sample_text": "You may discard any amount of Basic Energy from your Pokémon. This attack does 70 damage for each card you discarded in this way.",
+    "attacks": [
+      {
+        "card": "Raging Bolt ex",
+        "attack": "Bellowing Thunder",
+        "damage": "70×",
+        "text": "You may discard any amount of Basic Energy from your Pokémon. This attack does 70 damage for each card you discarded in this way."
+      },
+      {
+        "card": "Raging Bolt ex",
+        "attack": "Bellowing Thunder",
+        "damage": "70×",
+        "text": "You may discard any amount of Basic Energy from your Pokémon. This attack does 70 damage for each card you discarded in this way."
+      },
+      {
+        "card": "Raging Bolt ex",
+        "attack": "Bellowing Thunder",
+        "damage": "70×",
+        "text": "You may discard any amount of Basic Energy from your Pokémon. This attack does 70 damage for each card you discarded in this way."
+      },
+      {
+        "card": "Raging Bolt ex",
+        "attack": "Bellowing Thunder",
+        "damage": "70×",
+        "text": "You may discard any amount of Basic Energy from your Pokémon. This attack does 70 damage for each card you discarded in this way."
+      }
+    ]
+  },
+  "STATUS_BURN": {
+    "count": 3,
+    "coverage_pct": 1.0,
+    "description": "",
+    "sample_text": "Your opponent's Active Pokémon is now Burned.",
+    "attacks": [
+      {
+        "card": "Incineroar ex",
+        "attack": "Blaze Blast",
+        "damage": "240",
+        "text": "Your opponent's Active Pokémon is now Burned."
+      },
+      {
+        "card": "Centiskorch",
+        "attack": "Singe",
+        "damage": "",
+        "text": "Your opponent's Active Pokémon is now Burned."
+      },
+      {
+        "card": "Incineroar ex",
+        "attack": "Blaze Blast",
+        "damage": "240",
+        "text": "Your opponent's Active Pokémon is now Burned."
+      }
+    ]
+  },
+  "FLIP_BONUS_DAMAGE": {
+    "count": 3,
+    "coverage_pct": 1.0,
+    "description": "",
+    "sample_text": "Flip a coin. If heads, this attack does 30 more damage.",
+    "attacks": [
+      {
+        "card": "Azumarill",
+        "attack": "Play Rough",
+        "damage": "30+",
+        "text": "Flip a coin. If heads, this attack does 30 more damage."
+      },
+      {
+        "card": "Carkol",
+        "attack": "Knock Away",
+        "damage": "20+",
+        "text": "Flip a coin. If heads, this attack does 40 more damage."
+      },
+      {
+        "card": "Poochyena",
+        "attack": "Gnaw Off",
+        "damage": "30+",
+        "text": "Flip a coin. If heads, this attack does 20 more damage."
+      }
+    ]
+  },
+  "DAMAGE_PLUS_ONE_BENCH": {
+    "count": 3,
+    "coverage_pct": 1.0,
+    "description": "",
+    "sample_text": "This attack also does 20 damage to 1 of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)",
+    "attacks": [
+      {
+        "card": "Iron Valiant",
+        "attack": "Gemini Laser",
+        "damage": "20",
+        "text": "This attack also does 20 damage to 1 of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      },
+      {
+        "card": "Farigiraf ex",
+        "attack": "Dirty Beam",
+        "damage": "160",
+        "text": "This attack also does 30 damage to 1 of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      },
+      {
+        "card": "Farigiraf ex",
+        "attack": "Dirty Beam",
+        "damage": "160",
+        "text": "This attack also does 30 damage to 1 of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ]
+  },
+  "ATTACH_ENERGY_FROM_DISCARD": {
+    "count": 3,
+    "coverage_pct": 1.0,
+    "description": "",
+    "sample_text": "Attach up to 2 Basic Fighting Energy cards from your discard pile to your Benched Pokémon in any way you like.",
+    "attacks": [
+      {
+        "card": "Lycanroc",
+        "attack": "Turbo Edge",
+        "damage": "50",
+        "text": "Attach up to 2 Basic Fighting Energy cards from your discard pile to your Benched Pokémon in any way you like."
+      },
+      {
+        "card": "Mudsdale",
+        "attack": "Mud Stock",
+        "damage": "",
+        "text": "Attach a Basic Fighting Energy card from your discard pile to each of your Benched Pokémon."
+      },
+      {
+        "card": "Mudsdale",
+        "attack": "Mud Stock",
+        "damage": "",
+        "text": "Attach a Basic Fighting Energy card from your discard pile to each of your Benched Pokémon."
+      }
+    ]
+  },
+  "SHUFFLE_OPPONENT_BENCH": {
+    "count": 2,
+    "coverage_pct": 0.7,
+    "description": "",
+    "sample_text": "Choose 3 of your opponent's Benched Pokémon. If you do, shuffle all of your opponent's Benched Pokémon that you didn't choose, and all cards attached to those Pokémon, into their deck.",
+    "attacks": [
+      {
+        "card": "Shiftry",
+        "attack": "Expelling Tornado",
+        "damage": "",
+        "text": "Choose 3 of your opponent's Benched Pokémon. If you do, shuffle all of your opponent's Benched Pokémon that you didn't choose, and all cards attached to those Pokémon, into their deck."
+      },
+      {
+        "card": "Shiftry",
+        "attack": "Expelling Tornado",
+        "damage": "",
+        "text": "Choose 3 of your opponent's Benched Pokémon. If you do, shuffle all of your opponent's Benched Pokémon that you didn't choose, and all cards attached to those Pokémon, into their deck."
+      }
+    ]
+  },
+  "DAMAGE_BOUNCE_SELF_ENERGY": {
+    "count": 2,
+    "coverage_pct": 0.7,
+    "description": "",
+    "sample_text": "Put an Energy attached to this Pokémon into your hand.",
+    "attacks": [
+      {
+        "card": "Shiftry",
+        "attack": "Energy Loop",
+        "damage": "140",
+        "text": "Put an Energy attached to this Pokémon into your hand."
+      },
+      {
+        "card": "Shiftry",
+        "attack": "Energy Loop",
+        "damage": "140",
+        "text": "Put an Energy attached to this Pokémon into your hand."
+      }
+    ]
+  },
+  "DRAW_CARDS": {
+    "count": 2,
+    "coverage_pct": 0.7,
+    "description": "",
+    "sample_text": "Draw 2 cards.",
+    "attacks": [
+      {
+        "card": "Keldeo",
+        "attack": "Rapid Draw",
+        "damage": "20",
+        "text": "Draw 2 cards."
+      },
+      {
+        "card": "Latias",
+        "attack": "Allure",
+        "damage": "",
+        "text": "Draw 2 cards."
+      }
+    ]
+  },
+  "STATUS_SLEEP": {
+    "count": 2,
+    "coverage_pct": 0.7,
+    "description": "",
+    "sample_text": "Your opponent's Active Pokémon is now Asleep.",
+    "attacks": [
+      {
+        "card": "Snom",
+        "attack": "Powder Snow",
+        "damage": "10",
+        "text": "Your opponent's Active Pokémon is now Asleep."
+      },
+      {
+        "card": "Snom",
+        "attack": "Powder Snow",
+        "damage": "10",
+        "text": "Your opponent's Active Pokémon is now Asleep."
+      }
+    ]
+  },
+  "FLIP_OR_NOTHING": {
+    "count": 2,
+    "coverage_pct": 0.7,
+    "description": "",
+    "sample_text": "Flip a coin. If tails, this attack does nothing.",
+    "attacks": [
+      {
+        "card": "Yamper",
+        "attack": "Whimsy Tackle",
+        "damage": "20",
+        "text": "Flip a coin. If tails, this attack does nothing."
+      },
+      {
+        "card": "Solosis",
+        "attack": "Surprise Attack",
+        "damage": "30",
+        "text": "Flip a coin. If tails, this attack does nothing."
+      }
+    ]
+  },
+  "SEARCH_DECK_ATTACH_ENERGY": {
+    "count": 2,
+    "coverage_pct": 0.7,
+    "description": "",
+    "sample_text": "Search your deck for up to 2 Basic Lightning Energy cards and attach them to your Benched Pokémon in any way you like. Then, shuffle your deck.",
+    "attacks": [
+      {
+        "card": "Boltund",
+        "attack": "Electrifying Dash",
+        "damage": "50",
+        "text": "Search your deck for up to 2 Basic Lightning Energy cards and attach them to your Benched Pokémon in any way you like. Then, shuffle your deck."
+      },
+      {
+        "card": "Miraidon",
+        "attack": "Peak Acceleration",
+        "damage": "40",
+        "text": "Search your deck for up to 2 Basic Energy cards and attach them to your Future Pokémon in any way you like. Then, shuffle your deck."
+      }
+    ]
+  },
+  "DAMAGE_CONDITIONAL_VS_EX_V": {
+    "count": 2,
+    "coverage_pct": 0.7,
+    "description": "",
+    "sample_text": "If your opponent's Active Pokémon is a Pokémon ex or Pokémon V, this attack does 80 more damage.",
+    "attacks": [
+      {
+        "card": "Iron Hands",
+        "attack": "Superalloy Hands",
+        "damage": "80+",
+        "text": "If your opponent's Active Pokémon is a Pokémon ex or Pokémon V, this attack does 80 more damage."
+      },
+      {
+        "card": "Golurk",
+        "attack": "Fighting Fist",
+        "damage": "120+",
+        "text": "If your opponent's Active Pokémon is a Pokémon ex or Pokémon V, this attack does 120 more damage."
+      }
+    ]
+  },
+  "DAMAGE_CONDITIONAL_VS_TYPE": {
+    "count": 2,
+    "coverage_pct": 0.7,
+    "description": "",
+    "sample_text": "If your opponent's Active Pokémon is a Psychic Pokémon, this attack does 30 more damage.",
+    "attacks": [
+      {
+        "card": "Bronzor",
+        "attack": "Mirror Attack",
+        "damage": "10+",
+        "text": "If your opponent's Active Pokémon is a Psychic Pokémon, this attack does 30 more damage."
+      },
+      {
+        "card": "Bronzor",
+        "attack": "Mirror Attack",
+        "damage": "10+",
+        "text": "If your opponent's Active Pokémon is a Psychic Pokémon, this attack does 30 more damage."
+      }
+    ]
+  },
+  "LOOK_TOP_CARDS_BENCH_POKEMON": {
+    "count": 2,
+    "coverage_pct": 0.7,
+    "description": "",
+    "sample_text": "Look at the top 8 cards of your deck. You may put any number of Pokémon you find there onto your Bench. Shuffle the other cards back into your deck.",
+    "attacks": [
+      {
+        "card": "Reuniclus",
+        "attack": "Summoning Gate",
+        "damage": "",
+        "text": "Look at the top 8 cards of your deck. You may put any number of Pokémon you find there onto your Bench. Shuffle the other cards back into your deck."
+      },
+      {
+        "card": "Reuniclus",
+        "attack": "Summoning Gate",
+        "damage": "",
+        "text": "Look at the top 8 cards of your deck. You may put any number of Pokémon you find there onto your Bench. Shuffle the other cards back into your deck."
+      }
+    ]
+  },
+  "STATUS_BURN_CONFUSE_POISON": {
+    "count": 2,
+    "coverage_pct": 0.7,
+    "description": "",
+    "sample_text": "Your opponent's Active Pokémon is now Burned, Confused, and Poisoned.",
+    "attacks": [
+      {
+        "card": "Arbok",
+        "attack": "Panic Poison",
+        "damage": "",
+        "text": "Your opponent's Active Pokémon is now Burned, Confused, and Poisoned."
+      },
+      {
+        "card": "Arbok",
+        "attack": "Panic Poison",
+        "damage": "",
+        "text": "Your opponent's Active Pokémon is now Burned, Confused, and Poisoned."
+      }
+    ]
+  },
+  "FLIP_DISCARD_OPPONENT_ENERGY": {
+    "count": 2,
+    "coverage_pct": 0.7,
+    "description": "",
+    "sample_text": "Flip a coin. If heads, discard an Energy from your opponent's Active Pokémon.",
+    "attacks": [
+      {
+        "card": "Gastly",
+        "attack": "Mysterious Beam",
+        "damage": "",
+        "text": "Flip a coin. If heads, discard an Energy from your opponent's Active Pokémon."
+      },
+      {
+        "card": "Gastly",
+        "attack": "Mysterious Beam",
+        "damage": "",
+        "text": "Flip a coin. If heads, discard an Energy from your opponent's Active Pokémon."
+      }
+    ]
+  },
+  "MOVE_OPPONENT_ENERGY": {
+    "count": 2,
+    "coverage_pct": 0.7,
+    "description": "",
+    "sample_text": "You may move an Energy from your opponent's Active Pokémon to 1 of their Benched Pokémon.",
+    "attacks": [
+      {
+        "card": "Gengar ex",
+        "attack": "Tricky Steps",
+        "damage": "160",
+        "text": "You may move an Energy from your opponent's Active Pokémon to 1 of their Benched Pokémon."
+      },
+      {
+        "card": "Gengar ex",
+        "attack": "Tricky Steps",
+        "damage": "160",
+        "text": "You may move an Energy from your opponent's Active Pokémon to 1 of their Benched Pokémon."
+      }
+    ]
+  },
+  "DISCARD_SELF_ENERGY_SCALED_DAMAGE": {
+    "count": 2,
+    "coverage_pct": 0.7,
+    "description": "",
+    "sample_text": "Discard up to 2 Metal Energy from this Pokémon. This attack does 120 damage for each card you discarded in this way.",
+    "attacks": [
+      {
+        "card": "Scizor ex",
+        "attack": "Cross Breaker",
+        "damage": "120×",
+        "text": "Discard up to 2 Metal Energy from this Pokémon. This attack does 120 damage for each card you discarded in this way."
+      },
+      {
+        "card": "Scizor ex",
+        "attack": "Cross Breaker",
+        "damage": "120×",
+        "text": "Discard up to 2 Metal Energy from this Pokémon. This attack does 120 damage for each card you discarded in this way."
+      }
+    ]
+  },
+  "SETUP_NEXT_TURN_BONUS_DAMAGE": {
+    "count": 2,
+    "coverage_pct": 0.7,
+    "description": "",
+    "sample_text": "During your next turn, this Pokémon's Meteor Mash attack does 60 more damage (before applying Weakness and Resistance).",
+    "attacks": [
+      {
+        "card": "Metagross",
+        "attack": "Meteor Mash",
+        "damage": "60",
+        "text": "During your next turn, this Pokémon's Meteor Mash attack does 60 more damage (before applying Weakness and Resistance)."
+      },
+      {
+        "card": "Metagross",
+        "attack": "Meteor Mash",
+        "damage": "60",
+        "text": "During your next turn, this Pokémon's Meteor Mash attack does 60 more damage (before applying Weakness and Resistance)."
+      }
+    ]
+  },
+  "OPPONENT_REVEAL_BENCH_BASICS": {
+    "count": 2,
+    "coverage_pct": 0.7,
+    "description": "",
+    "sample_text": "Your opponent reveals their hand. Put up to 2 Basic Pokémon you find there onto your opponent's Bench.",
+    "attacks": [
+      {
+        "card": "Lickitung",
+        "attack": "Tongue Pull",
+        "damage": "",
+        "text": "Your opponent reveals their hand. Put up to 2 Basic Pokémon you find there onto your opponent's Bench."
+      },
+      {
+        "card": "Lickitung",
+        "attack": "Tongue Pull",
+        "damage": "",
+        "text": "Your opponent reveals their hand. Put up to 2 Basic Pokémon you find there onto your opponent's Bench."
+      }
+    ]
+  },
+  "SEARCH_DECK_BASICS_TO_BENCH": {
+    "count": 2,
+    "coverage_pct": 0.7,
+    "description": "",
+    "sample_text": "Search your deck for up to 3 Basic Pokémon and put them onto your Bench. Then, shuffle your deck.",
+    "attacks": [
+      {
+        "card": "Chatot",
+        "attack": "A Cappella",
+        "damage": "",
+        "text": "Search your deck for up to 3 Basic Pokémon and put them onto your Bench. Then, shuffle your deck."
+      },
+      {
+        "card": "Chatot",
+        "attack": "A Cappella",
+        "damage": "",
+        "text": "Search your deck for up to 3 Basic Pokémon and put them onto your Bench. Then, shuffle your deck."
+      }
+    ]
+  },
+  "DISCARD_OPPONENT_TOOLS": {
+    "count": 2,
+    "coverage_pct": 0.7,
+    "description": "",
+    "sample_text": "Discard up to 2 Pokémon Tools from your opponent's Pokémon.",
+    "attacks": [
+      {
+        "card": "Minccino",
+        "attack": "Cleaning Up",
+        "damage": "",
+        "text": "Discard up to 2 Pokémon Tools from your opponent's Pokémon."
+      },
+      {
+        "card": "Minccino",
+        "attack": "Cleaning Up",
+        "damage": "",
+        "text": "Discard up to 2 Pokémon Tools from your opponent's Pokémon."
+      }
+    ]
+  },
+  "DAMAGE_SCALED_BY_SPECIAL_ENERGY": {
+    "count": 2,
+    "coverage_pct": 0.7,
+    "description": "",
+    "sample_text": "This attack does 70 damage for each Special Energy card attached to this Pokémon.",
+    "attacks": [
+      {
+        "card": "Cinccino",
+        "attack": "Special Roll",
+        "damage": "70×",
+        "text": "This attack does 70 damage for each Special Energy card attached to this Pokémon."
+      },
+      {
+        "card": "Cinccino",
+        "attack": "Special Roll",
+        "damage": "70×",
+        "text": "This attack does 70 damage for each Special Energy card attached to this Pokémon."
+      }
+    ]
+  },
+  "DAMAGE_CONDITIONAL_ALL_BENCH_DAMAGED": {
+    "count": 2,
+    "coverage_pct": 0.7,
+    "description": "",
+    "sample_text": "If all of your Benched Pokémon have at least 1 damage counter on them, this attack does 120 more damage.",
+    "attacks": [
+      {
+        "card": "Drampa",
+        "attack": "Raging Cannon",
+        "damage": "100+",
+        "text": "If all of your Benched Pokémon have at least 1 damage counter on them, this attack does 120 more damage."
+      },
+      {
+        "card": "Drampa",
+        "attack": "Raging Cannon",
+        "damage": "100+",
+        "text": "If all of your Benched Pokémon have at least 1 damage counter on them, this attack does 120 more damage."
+      }
+    ]
+  },
+  "DAMAGE_SPREAD_BENCH_EX_V": {
+    "count": 1,
+    "coverage_pct": 0.3,
+    "description": "",
+    "sample_text": "This attack does 60 damage to 1 of your opponent's Benched Pokémon ex or Benched Pokémon V. (Don't apply Weakness and Resistance for Benched Pokémon.)",
+    "attacks": [
+      {
+        "card": "Shaymin",
+        "attack": "Pinpoint Dive",
+        "damage": "",
+        "text": "This attack does 60 damage to 1 of your opponent's Benched Pokémon ex or Benched Pokémon V. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ]
+  },
+  "SEARCH_DECK_SPECIFIC_POKEMON_TO_BENCH": {
+    "count": 1,
+    "coverage_pct": 0.3,
+    "description": "",
+    "sample_text": "Search your deck for up to 2 Grubbin and put them onto your Bench. Then, shuffle your deck.",
+    "attacks": [
+      {
+        "card": "Grubbin",
+        "attack": "Flock",
+        "damage": "",
+        "text": "Search your deck for up to 2 Grubbin and put them onto your Bench. Then, shuffle your deck."
+      }
+    ]
+  },
+  "DAMAGE_CONDITIONAL_METAL_ON_BENCH": {
+    "count": 1,
+    "coverage_pct": 0.3,
+    "description": "",
+    "sample_text": "If you have any Metal Pokémon on your Bench, this attack does 80 more damage.",
+    "attacks": [
+      {
+        "card": "Dhelmise",
+        "attack": "Steel Anchor",
+        "damage": "80+",
+        "text": "If you have any Metal Pokémon on your Bench, this attack does 80 more damage."
+      }
+    ]
+  },
+  "FLIP_PER_ENERGY_DAMAGE": {
+    "count": 1,
+    "coverage_pct": 0.3,
+    "description": "",
+    "sample_text": "Flip a coin for each Energy attached to this Pokémon. This attack does 80 damage for each heads.",
+    "attacks": [
+      {
+        "card": "Brambleghast",
+        "attack": "Powerful Needles",
+        "damage": "80×",
+        "text": "Flip a coin for each Energy attached to this Pokémon. This attack does 80 damage for each heads."
+      }
+    ]
+  },
+  "STATUS_BURN_CANT_RETREAT": {
+    "count": 1,
+    "coverage_pct": 0.3,
+    "description": "",
+    "sample_text": "Your opponent's Active Pokémon is now Burned. During your opponent's next turn, that Pokémon can't retreat.",
+    "attacks": [
+      {
+        "card": "Scovillain ex",
+        "attack": "Chili Snapper Bind",
+        "damage": "",
+        "text": "Your opponent's Active Pokémon is now Burned. During your opponent's next turn, that Pokémon can't retreat."
+      }
+    ]
+  },
+  "MILL_PLUS_DISCARD_HAND": {
+    "count": 1,
+    "coverage_pct": 0.3,
+    "description": "",
+    "sample_text": "Discard a random card from your opponent's hand. Discard the top card of your opponent's deck.",
+    "attacks": [
+      {
+        "card": "Scovillain ex",
+        "attack": "Two-Headed Crushing",
+        "damage": "140",
+        "text": "Discard a random card from your opponent's hand. Discard the top card of your opponent's deck."
+      }
+    ]
+  },
+  "DAMAGE_SCALED_BY_OPPONENT_ENERGY": {
+    "count": 1,
+    "coverage_pct": 0.3,
+    "description": "",
+    "sample_text": "This attack does 30 more damage for each Energy attached to your opponent's Active Pokémon.",
+    "attacks": [
+      {
+        "card": "Rabsca",
+        "attack": "Psychic",
+        "damage": "10+",
+        "text": "This attack does 30 more damage for each Energy attached to your opponent's Active Pokémon."
+      }
+    ]
+  },
+  "SEARCH_DECK_ENERGY_TO_HAND": {
+    "count": 1,
+    "coverage_pct": 0.3,
+    "description": "",
+    "sample_text": "Search your deck for a Basic Energy card, reveal it, and put it into your hand. Then, shuffle your deck.",
+    "attacks": [
+      {
+        "card": "Ponyta",
+        "attack": "Charge Energy",
+        "damage": "",
+        "text": "Search your deck for a Basic Energy card, reveal it, and put it into your hand. Then, shuffle your deck."
+      }
+    ]
+  },
+  "DAMAGE_CONDITIONAL_OPPONENT_BURNED": {
+    "count": 1,
+    "coverage_pct": 0.3,
+    "description": "",
+    "sample_text": "If your opponent's Active Pokémon is Burned, this attack does 40 more damage.",
+    "attacks": [
+      {
+        "card": "Slugma",
+        "attack": "Roasting Heat",
+        "damage": "10+",
+        "text": "If your opponent's Active Pokémon is Burned, this attack does 40 more damage."
+      }
+    ]
+  },
+  "SHUFFLE_HAND_DRAW_6": {
+    "count": 1,
+    "coverage_pct": 0.3,
+    "description": "",
+    "sample_text": "Shuffle your hand into your deck. Then, draw 6 cards.",
+    "attacks": [
+      {
+        "card": "Victini",
+        "attack": "Flippity Flap",
+        "damage": "",
+        "text": "Shuffle your hand into your deck. Then, draw 6 cards."
+      }
+    ]
+  },
+  "DISCARD_OPPONENT_SPECIAL_ENERGY": {
+    "count": 1,
+    "coverage_pct": 0.3,
+    "description": "",
+    "sample_text": "Discard a Special Energy from your opponent's Active Pokémon.",
+    "attacks": [
+      {
+        "card": "Victini",
+        "attack": "Singe Off",
+        "damage": "30",
+        "text": "Discard a Special Energy from your opponent's Active Pokémon."
+      }
+    ]
+  },
+  "DAMAGE_FLIP_DISCARD_SELF_ENERGY": {
+    "count": 1,
+    "coverage_pct": 0.3,
+    "description": "",
+    "sample_text": "Flip 3 coins. For each tails, discard an Energy from this Pokémon.",
+    "attacks": [
+      {
+        "card": "Heatmor",
+        "attack": "Licking Flames",
+        "damage": "130",
+        "text": "Flip 3 coins. For each tails, discard an Energy from this Pokémon."
+      }
+    ]
+  },
+  "DAMAGE_CONDITIONAL_REQUIRES_BURN": {
+    "count": 1,
+    "coverage_pct": 0.3,
+    "description": "",
+    "sample_text": "If your opponent's Active Pokémon isn't Burned, this attack does nothing.",
+    "attacks": [
+      {
+        "card": "Centiskorch",
+        "attack": "Charring Breath",
+        "damage": "180",
+        "text": "If your opponent's Active Pokémon isn't Burned, this attack does nothing."
+      }
+    ]
+  },
+  "DAMAGE_SELF_SWITCH": {
+    "count": 1,
+    "coverage_pct": 0.3,
+    "description": "",
+    "sample_text": "Switch this Pokémon with 1 of your Benched Pokémon.",
+    "attacks": [
+      {
+        "card": "Croconaw",
+        "attack": "Reverse Thrust",
+        "damage": "30",
+        "text": "Switch this Pokémon with 1 of your Benched Pokémon."
+      }
+    ]
+  },
+  "FLIP_DISCARD_OPPONENT_HAND": {
+    "count": 1,
+    "coverage_pct": 0.3,
+    "description": "",
+    "sample_text": "Flip 3 coins. For each heads, discard a random card from your opponent's hand.",
+    "attacks": [
+      {
+        "card": "Sharpedo",
+        "attack": "Chew Off",
+        "damage": "50",
+        "text": "Flip 3 coins. For each heads, discard a random card from your opponent's hand."
+      }
+    ]
+  },
+  "OPPONENT_CANT_ATTACK": {
+    "count": 1,
+    "coverage_pct": 0.3,
+    "description": "",
+    "sample_text": "During your opponent's next turn, the Defending Pokémon can't attack.",
+    "attacks": [
+      {
+        "card": "Frosmoth",
+        "attack": "Freezing Chill",
+        "damage": "100",
+        "text": "During your opponent's next turn, the Defending Pokémon can't attack."
+      }
+    ]
+  },
+  "SEARCH_DECK_ITEM_TO_HAND": {
+    "count": 1,
+    "coverage_pct": 0.3,
+    "description": "",
+    "sample_text": "Search your deck for an Item card, reveal it, and put it into your hand. Then, shuffle your deck.",
+    "attacks": [
+      {
+        "card": "Wiglett",
+        "attack": "Lucky Find",
+        "damage": "",
+        "text": "Search your deck for an Item card, reveal it, and put it into your hand. Then, shuffle your deck."
+      }
+    ]
+  },
+  "DAMAGE_RECOIL_SCALED_BY_SELF_COUNTERS": {
+    "count": 1,
+    "coverage_pct": 0.3,
+    "description": "",
+    "sample_text": "This Pokémon also does 10 damage to itself for each damage counter on it.",
+    "attacks": [
+      {
+        "card": "Palafin",
+        "attack": "Vanguard Punch",
+        "damage": "130",
+        "text": "This Pokémon also does 10 damage to itself for each damage counter on it."
+      }
+    ]
+  },
+  "DAMAGE_ALL_DAMAGED_POKEMON": {
+    "count": 1,
+    "coverage_pct": 0.3,
+    "description": "",
+    "sample_text": "This attack does 50 damage to each Pokémon that has any damage counters on it (both yours and your opponent's), except for this Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)",
+    "attacks": [
+      {
+        "card": "Raichu",
+        "attack": "Collateral Bolts",
+        "damage": "",
+        "text": "This attack does 50 damage to each Pokémon that has any damage counters on it (both yours and your opponent's), except for this Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ]
+  },
+  "DAMAGE_CONDITIONAL_OPPONENT_TYPE_IN_PLAY": {
+    "count": 1,
+    "coverage_pct": 0.3,
+    "description": "",
+    "sample_text": "If your opponent has any Water Pokémon in play, this attack does 120 more damage.",
+    "attacks": [
+      {
+        "card": "Electivire",
+        "attack": "Short-Circuit Knuckle",
+        "damage": "40+",
+        "text": "If your opponent has any Water Pokémon in play, this attack does 120 more damage."
+      }
+    ]
+  },
+  "DAMAGE_SCALED_BY_SPECIFIC_BENCH": {
+    "count": 1,
+    "coverage_pct": 0.3,
+    "description": "",
+    "sample_text": "This attack does 80 more damage for each of your Benched Charjabug.",
+    "attacks": [
+      {
+        "card": "Vikavolt",
+        "attack": "Circuit Cannon",
+        "damage": "120+",
+        "text": "This attack does 80 more damage for each of your Benched Charjabug."
+      }
+    ]
+  },
+  "COPY_OPPONENT_SUPPORTER": {
+    "count": 1,
+    "coverage_pct": 0.3,
+    "description": "",
+    "sample_text": "Your opponent reveals their hand. You may use the effect of a Supporter card you find there as the effect of this attack.",
+    "attacks": [
+      {
+        "card": "Mr. Mime",
+        "attack": "Look-Alike Show",
+        "damage": "",
+        "text": "Your opponent reveals their hand. You may use the effect of a Supporter card you find there as the effect of this attack."
+      }
+    ]
+  },
+  "FLIP_UNTIL_TAILS_DAMAGE": {
+    "count": 1,
+    "coverage_pct": 0.3,
+    "description": "",
+    "sample_text": "Flip a coin until you get tails. This attack does 10 damage for each heads.",
+    "attacks": [
+      {
+        "card": "Marill",
+        "attack": "Ball Roll",
+        "damage": "10×",
+        "text": "Flip a coin until you get tails. This attack does 10 damage for each heads."
+      }
+    ]
+  },
+  "DAMAGE_SCALED_BY_OPPONENT_DAMAGE_COUNTERS": {
+    "count": 1,
+    "coverage_pct": 0.3,
+    "description": "",
+    "sample_text": "This attack does 10 more damage for each damage counter on your opponent's Active Pokémon.",
+    "attacks": [
+      {
+        "card": "Girafarig",
+        "attack": "Psychic Assault",
+        "damage": "20+",
+        "text": "This attack does 10 more damage for each damage counter on your opponent's Active Pokémon."
+      }
+    ]
+  },
+  "OPPONENT_CANT_EVOLVE": {
+    "count": 1,
+    "coverage_pct": 0.3,
+    "description": "",
+    "sample_text": "During your opponent's next turn, they can't play any Pokémon from their hand to evolve their Pokémon.",
+    "attacks": [
+      {
+        "card": "Bronzong",
+        "attack": "Evolution Jammer",
+        "damage": "30",
+        "text": "During your opponent's next turn, they can't play any Pokémon from their hand to evolve their Pokémon."
+      }
+    ]
+  },
+  "SETUP_NEXT_TURN_EXTRA_PRIZE": {
+    "count": 1,
+    "coverage_pct": 0.3,
+    "description": "",
+    "sample_text": "During your next turn, if the Defending Pokémon is Knocked Out, take 2 more Prize cards.",
+    "attacks": [
+      {
+        "card": "Ribombee",
+        "attack": "Plentiful Pollen",
+        "damage": "30",
+        "text": "During your next turn, if the Defending Pokémon is Knocked Out, take 2 more Prize cards."
+      }
+    ]
+  },
+  "HEAL_BENCHED_POKEMON": {
+    "count": 1,
+    "coverage_pct": 0.3,
+    "description": "",
+    "sample_text": "Heal 100 damage from 1 of your Benched Ancient Pokémon.",
+    "attacks": [
+      {
+        "card": "Scream Tail",
+        "attack": "Supportive Singing",
+        "damage": "",
+        "text": "Heal 100 damage from 1 of your Benched Ancient Pokémon."
+      }
+    ]
+  },
+  "DAMAGE_COUNTERS_SPREAD_BENCH": {
+    "count": 1,
+    "coverage_pct": 0.3,
+    "description": "",
+    "sample_text": "Put 2 damage counters on your opponent's Benched Pokémon in any way you like.",
+    "attacks": [
+      {
+        "card": "Flutter Mane",
+        "attack": "Hex Hurl",
+        "damage": "90",
+        "text": "Put 2 damage counters on your opponent's Benched Pokémon in any way you like."
+      }
+    ]
+  },
+  "LOOK_TOP_CARDS_REORDER": {
+    "count": 1,
+    "coverage_pct": 0.3,
+    "description": "",
+    "sample_text": "Look at the top 4 cards of your deck and put them back in any order.",
+    "attacks": [
+      {
+        "card": "Iron Valiant",
+        "attack": "Calculation",
+        "damage": "",
+        "text": "Look at the top 4 cards of your deck and put them back in any order."
+      }
+    ]
+  },
+  "DAMAGE_CONDITIONAL_FUTURE_SUPPORTER": {
+    "count": 1,
+    "coverage_pct": 0.3,
+    "description": "",
+    "sample_text": "If you played a Future Supporter card from your hand during this turn, this attack does 100 more damage.",
+    "attacks": [
+      {
+        "card": "Iron Valiant",
+        "attack": "Majestic Sword",
+        "damage": "100+",
+        "text": "If you played a Future Supporter card from your hand during this turn, this attack does 100 more damage."
+      }
+    ]
+  },
+  "DAMAGE_SCALED_BY_OWN_ENERGY_TYPE": {
+    "count": 1,
+    "coverage_pct": 0.3,
+    "description": "",
+    "sample_text": "This attack does 80 more damage for each Fire Energy attached to this Pokémon.",
+    "attacks": [
+      {
+        "card": "Coalossal",
+        "attack": "Gatling Tar",
+        "damage": "40+",
+        "text": "This attack does 80 more damage for each Fire Energy attached to this Pokémon."
+      }
+    ]
+  },
+  "MILL_OPPONENT_DECK": {
+    "count": 1,
+    "coverage_pct": 0.3,
+    "description": "",
+    "sample_text": "Discard the top 2 cards of your opponent's deck.",
+    "attacks": [
+      {
+        "card": "Coalossal",
+        "attack": "Cragalanche",
+        "damage": "150",
+        "text": "Discard the top 2 cards of your opponent's deck."
+      }
+    ]
+  },
+  "DAMAGE_CONDITIONAL_BENCH_DAMAGED": {
+    "count": 1,
+    "coverage_pct": 0.3,
+    "description": "",
+    "sample_text": "If your Benched Pokémon have any damage counters on them, this attack does 80 more damage.",
+    "attacks": [
+      {
+        "card": "Great Tusk",
+        "attack": "Wrathful Charge",
+        "damage": "80+",
+        "text": "If your Benched Pokémon have any damage counters on them, this attack does 80 more damage."
+      }
+    ]
+  },
+  "DAMAGE_CONDITIONAL_ENERGY_IN_PLAY": {
+    "count": 1,
+    "coverage_pct": 0.3,
+    "description": "",
+    "sample_text": "If you have 3 or more Energy in play, this attack does 70 more damage. This attack's damage isn't affected by Weakness.",
+    "attacks": [
+      {
+        "card": "Sandy Shocks",
+        "attack": "Magnetic Burst",
+        "damage": "20+",
+        "text": "If you have 3 or more Energy in play, this attack does 70 more damage. This attack's damage isn't affected by Weakness."
+      }
+    ]
+  },
+  "STATUS_CONFUSE_POISON": {
+    "count": 1,
+    "coverage_pct": 0.3,
+    "description": "",
+    "sample_text": "Flip a coin. If heads, your opponent's Active Pokémon is now Confused and Poisoned.",
+    "attacks": [
+      {
+        "card": "Ekans",
+        "attack": "Poison Blend",
+        "damage": "",
+        "text": "Flip a coin. If heads, your opponent's Active Pokémon is now Confused and Poisoned."
+      }
+    ]
+  },
+  "STATUS_POISON": {
+    "count": 1,
+    "coverage_pct": 0.3,
+    "description": "",
+    "sample_text": "Your opponent's Active Pokémon is now Poisoned.",
+    "attacks": [
+      {
+        "card": "Haunter",
+        "attack": "Super Poison Breath",
+        "damage": "30",
+        "text": "Your opponent's Active Pokémon is now Poisoned."
+      }
+    ]
+  },
+  "FORCE_SWITCH_OPPONENT_CHOICE": {
+    "count": 1,
+    "coverage_pct": 0.3,
+    "description": "",
+    "sample_text": "Switch out your opponent's Active Pokémon to the Bench. (Your opponent chooses the new Active Pokémon.)",
+    "attacks": [
+      {
+        "card": "Mightyena",
+        "attack": "Kick Away",
+        "damage": "50",
+        "text": "Switch out your opponent's Active Pokémon to the Bench. (Your opponent chooses the new Active Pokémon.)"
+      }
+    ]
+  },
+  "MOVE_OPPONENT_DAMAGE_COUNTERS": {
+    "count": 1,
+    "coverage_pct": 0.3,
+    "description": "",
+    "sample_text": "You may move any number of damage counters from your opponent's Benched Pokémon to their Active Pokémon.",
+    "attacks": [
+      {
+        "card": "Sableye",
+        "attack": "Damage Collection",
+        "damage": "",
+        "text": "You may move any number of damage counters from your opponent's Benched Pokémon to their Active Pokémon."
+      }
+    ]
+  },
+  "DAMAGE_SCALED_BY_DISCARD_PILE": {
+    "count": 1,
+    "coverage_pct": 0.3,
+    "description": "",
+    "sample_text": "This attack does 10 more damage for each Ancient card in your discard pile.",
+    "attacks": [
+      {
+        "card": "Roaring Moon",
+        "attack": "Vengeance Fletching",
+        "damage": "70+",
+        "text": "This attack does 10 more damage for each Ancient card in your discard pile."
+      }
+    ]
+  },
+  "FORCE_SWITCH_OPPONENT": {
+    "count": 1,
+    "coverage_pct": 0.3,
+    "description": "",
+    "sample_text": "Switch in 1 of your opponent's Benched Pokémon to the Active Spot. This attack does 30 damage to the new Active Pokémon.",
+    "attacks": [
+      {
+        "card": "Mawile",
+        "attack": "Invite and Strike",
+        "damage": "",
+        "text": "Switch in 1 of your opponent's Benched Pokémon to the Active Spot. This attack does 30 damage to the new Active Pokémon."
+      }
+    ]
+  },
+  "DAMAGE_MOVE_SELF_ENERGY_TO_BENCH": {
+    "count": 1,
+    "coverage_pct": 0.3,
+    "description": "",
+    "sample_text": "Move an Energy from this Pokémon to 1 of your Benched Pokémon.",
+    "attacks": [
+      {
+        "card": "Iron Treads",
+        "attack": "Wheel Pass",
+        "damage": "60",
+        "text": "Move an Energy from this Pokémon to 1 of your Benched Pokémon."
+      }
+    ]
+  },
+  "DAMAGE_IGNORE_EFFECTS": {
+    "count": 1,
+    "coverage_pct": 0.3,
+    "description": "",
+    "sample_text": "This attack's damage isn't affected by any effects on your opponent's Active Pokémon.",
+    "attacks": [
+      {
+        "card": "Koraidon",
+        "attack": "Shred",
+        "damage": "130",
+        "text": "This attack's damage isn't affected by any effects on your opponent's Active Pokémon."
+      }
+    ]
+  },
+  "DAMAGE_SCALED_BY_SELF_DAMAGE_COUNTERS": {
+    "count": 1,
+    "coverage_pct": 0.3,
+    "description": "",
+    "sample_text": "This attack does 10 more damage for each damage counter on this Pokémon.",
+    "attacks": [
+      {
+        "card": "Koraidon ex",
+        "attack": "Retribution Strike",
+        "damage": "20+",
+        "text": "This attack does 10 more damage for each damage counter on this Pokémon."
+      }
+    ]
+  },
+  "DAMAGE_CONDITIONAL_OPPONENT_DAMAGED": {
+    "count": 1,
+    "coverage_pct": 0.3,
+    "description": "",
+    "sample_text": "If your opponent's Active Pokémon already has any damage counters on it, this attack does 100 more damage.",
+    "attacks": [
+      {
+        "card": "Miraidon ex",
+        "attack": "Repulsion Bolt",
+        "damage": "60+",
+        "text": "If your opponent's Active Pokémon already has any damage counters on it, this attack does 100 more damage."
+      }
+    ]
+  },
+  "OPPONENT_REVEAL_HAND": {
+    "count": 1,
+    "coverage_pct": 0.3,
+    "description": "",
+    "sample_text": "Your opponent reveals their hand.",
+    "attacks": [
+      {
+        "card": "Hoothoot",
+        "attack": "Silent Wing",
+        "damage": "20",
+        "text": "Your opponent reveals their hand."
+      }
+    ]
+  },
+  "SEARCH_DECK_ANY_2_TO_HAND": {
+    "count": 1,
+    "coverage_pct": 0.3,
+    "description": "",
+    "sample_text": "You may search your deck for up to 2 cards and put them into your hand. Then, shuffle your deck.",
+    "attacks": [
+      {
+        "card": "Noctowl",
+        "attack": "Talon Hunt",
+        "damage": "70",
+        "text": "You may search your deck for up to 2 cards and put them into your hand. Then, shuffle your deck."
+      }
+    ]
+  },
+  "SEARCH_DECK_ONE_BASIC_TO_BENCH": {
+    "count": 1,
+    "coverage_pct": 0.3,
+    "description": "",
+    "sample_text": "Search your deck for a Basic Pokémon and put it onto your Bench. Then, shuffle your deck.",
+    "attacks": [
+      {
+        "card": "Skitty",
+        "attack": "Call for Family",
+        "damage": "",
+        "text": "Search your deck for a Basic Pokémon and put it onto your Bench. Then, shuffle your deck."
+      }
+    ]
+  },
+  "MOVE_OWN_ENERGY_ANY": {
+    "count": 1,
+    "coverage_pct": 0.3,
+    "description": "",
+    "sample_text": "You may move any amount of Energy from your Pokémon to your other Pokémon in any way you like.",
+    "attacks": [
+      {
+        "card": "Delcatty",
+        "attack": "Energy Blender",
+        "damage": "110",
+        "text": "You may move any amount of Energy from your Pokémon to your other Pokémon in any way you like."
+      }
+    ]
+  },
+  "BOUNCE_OPPONENT_ENERGY": {
+    "count": 1,
+    "coverage_pct": 0.3,
+    "description": "",
+    "sample_text": "You may put 2 Energy attached to your opponent's Active Pokémon into their hand.",
+    "attacks": [
+      {
+        "card": "Unfezant",
+        "attack": "Opposing Winds",
+        "damage": "70",
+        "text": "You may put 2 Energy attached to your opponent's Active Pokémon into their hand."
+      }
+    ]
+  }
+}
