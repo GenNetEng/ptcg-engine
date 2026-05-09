@@ -1,7 +1,7 @@
-import { describe, it, expect } from 'vitest'
+import { describe, it, expect } from 'vitest';
 
 describe('scaffold', () => {
   it('test runner is working', () => {
-    expect(1 + 1).toBe(2)
-  })
-})
+    expect(true).toBe(true);
+  });
+});
