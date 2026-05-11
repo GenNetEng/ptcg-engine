@@ -1,4 +1,4 @@
-import type { EnergyType } from '../engine/types.js'
+import type { EnergyType } from '../engine/types.js';
 
 export interface CardData {
   id: string;
@@ -10,14 +10,13 @@ export interface CardData {
 }
 
 export interface PokemonCardData extends CardData {
-    types: EnergyType[]; // A Pokémon can have multiple types (e.g., Charizard is Fire and Flying)
-    stage: PokemonStage;
-    retreatCost: EnergyType[];
-    hp: number;
-    weaknesses: { type: EnergyType; value: string }[];
-    resistances: { type: EnergyType; value: string }[];
-    attacks: Attack[];
-
+  types: EnergyType[];
+  stage: PokemonStage;
+  retreatCost: EnergyType[];
+  hp: number;
+  weaknesses: { type: EnergyType; value: string }[];
+  resistances: { type: EnergyType; value: string }[];
+  attacks: Attack[];
 }
 
 export interface Attack {
@@ -31,9 +30,9 @@ export interface Attack {
 
 export type CardType = 'Pokemon' | 'Trainer' | 'Energy';
 
-export type PokemonStage = 
-    | 'Basic'
-    | 'Stage 1'
-    | 'Stage 2';
+export type PokemonStage =
+  | 'Basic'
+  | 'Stage 1'
+  | 'Stage 2';
 
 export type TrainerType = 'Item' | 'Supporter' | 'Stadium' | 'Tool';
