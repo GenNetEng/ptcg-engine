@@ -1,4 +1,5 @@
 // ─── Pokémon Types ────────────────────────────────────────────────────────────
+// TODO: PokemonType is redundant with EnergyType — consolidate in src/shared/types.ts post-POC
 
 export type PokemonType =
 
@@ -13,6 +14,24 @@ export type PokemonType =
   | 'Metal' 
   | 'Dragon' 
   | 'Fairy'
+
+
+// ─── Energy Types ─────────────────────────────────────────────────────────────
+// TODO: EnergyType does not account for Special Energy cards (Double Turbo, Reversal, etc.)
+// Needs BasicEnergyType and SpecialEnergyType split in src/shared/types.ts post-POC
+
+export type EnergyType =
+  | { name: 'Colorless', symbol: 'c' }
+  | { name: 'Darkness', symbol: 'd' }
+  | { name: 'Dragon', symbol: 'n' }
+  | { name: 'Fairy', symbol: 'y' }
+  | { name: 'Fire', symbol: 'r' }
+  | { name: 'Fighting', symbol: 'f' }
+  | { name: 'Grass', symbol: 'g' }
+  | { name: 'Lightning', symbol: 'l' }
+  | { name: 'Metal', symbol: 'm' }
+  | { name: 'Psychic', symbol: 'p' }
+  | { name: 'Water', symbol: 'w' }
 
 // --- Marker Types ────────────────────────────────────────────────────────────────
 
