@@ -7,7 +7,9 @@ services:
       - "3000:3000"
     volumes:
       - .:/app
-      - /app/node_modules   # keep container node_modules isolated
+      - /app/node_modules
     environment:
       - NODE_ENV=development
+      - PORT=3000
+    command: npx tsx watch src/api/server.ts
     restart: unless-stopped
