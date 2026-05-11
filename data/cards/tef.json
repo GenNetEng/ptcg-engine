@@ -1,0 +1,58 @@
+[
+    {
+        "id": "sv5-1",
+        "name": "Scyther",
+        "set": "TEF",
+        "setNumber": "001",
+        "regulationMark": "H",
+        "cardType": "Pokemon",
+        "types": [{ "name": "Grass", "symbol": "g" }],
+        "stage": "Basic",
+        "hp": 70,
+        "retreatCost": [{ "name": "Colorless", "symbol": "c" }],
+        "weaknesses": [{ "type": { "name": "Fire", "symbol": "r" }, "value": "x2" }],
+        "resistances": [],
+        "attacks": [
+            {
+            "name": "Cut Up",
+            "cost": [{ "name": "Colorless", "symbol": "c" }],
+            "damage": 10,
+            "text": "",
+            "pattern": "damage-only",
+            "patternParams": { "damage": 10 }
+            },
+            {
+            "name": "Slashing Strike",
+            "cost": [{ "name": "Colorless", "symbol": "c" }, { "name": "Colorless", "symbol": "c" }],
+            "damage": 60,
+            "text": "During your next turn, this Pokémon can't use Slashing Strike.",
+            "pattern": "damage-only",
+            "patternParams": { "damage": 60 }
+            }
+        ]
+        },
+        {
+        "id": "sv5-168",
+        "name": "Snom",
+        "set": "TEF",
+        "setNumber": "168",
+        "regulationMark": "H",
+        "cardType": "Pokemon",
+        "types": [{ "name": "Water", "symbol": "w" }],
+        "stage": "Basic",
+        "hp": 40,
+        "retreatCost": [{ "name": "Colorless", "symbol": "c" }],
+        "weaknesses": [{ "type": { "name": "Metal", "symbol": "m" }, "value": "x2" }],
+        "resistances": [],
+        "attacks": [
+            {
+            "name": "Powder Snow",
+            "cost": [{ "name": "Colorless", "symbol": "c" }],
+            "damage": 10,
+            "text": "Your opponent's Active Pokémon is now Asleep.",
+            "pattern": "damage-plus-condition",
+            "patternParams": { "damage": 10, "condition": "asleep" }
+            }
+        ]
+        }
+]
