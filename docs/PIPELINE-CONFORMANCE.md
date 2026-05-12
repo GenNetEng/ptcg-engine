@@ -272,3 +272,77 @@ The official turn structure per Rulebook p.10–15:
 
 **POC implements enough to resolve a basic attack correctly.**
 **Phase 2 priority items: G3 (Weakness), G4 (Resistance), Step C (Confusion), full Step L (KO procedure), Checkup order.**
+
+---
+
+## Ruleset Versioning
+
+Rules change between series and some players play retro formats. The engine must know
+which ruleset it is resolving under — not just what the current rules are.
+
+### Known rule differences across formats
+
+| Rule | Current (SV / 2026) | Diamond & Pearl era | Black & White era |
+|------|--------------------|--------------------|-------------------|
+| Weakness | ×2 | +30 | ×2 |
+| Resistance | −30 | −30 | −20 |
+| Confusion damage | 3 damage counters | 3 damage counters | 3 damage counters |
+| Prize count | 6 | 6 | 6 |
+| Bench size | 5 | 5 | 5 |
+| Checkup order | Poison→Burn→Sleep→Paralysis | Same | Same |
+
+> This table will grow as retro format support is added. Always verify against the
+> official rulebook for the relevant series before implementing.
+
+### Architectural approach
+
+Each ruleset registers its own pipeline. Shared steps that do not change between
+formats live in a common module. Format-specific steps (damage calculation, etc.)
+live in the ruleset's own pipeline file.
+
+```
+src/engine/pipelines/
+  common/
+    check-energy-cost.ts     ← does not change between formats
+    resolve-kos.ts           ← does not change between formats
+    award-prizes.ts          ← does not change between formats
+  sv/                        ← Scarlet & Violet series (current, default)
+    pipeline.ts
+    apply-damage.ts          ← ×2 Weakness, −30 Resistance
+  bw/                        ← Black & White (retro)
+    pipeline.ts
+    apply-damage.ts          ← ×2 Weakness, −20 Resistance
+  dp/                        ← Diamond & Pearl (retro)
+    pipeline.ts
+    apply-damage.ts          ← +30 Weakness, −30 Resistance
+```
+
+A PipelineRegistry (sibling to PatternRegistry) resolves the correct pipeline
+from state.rulesetVersion:
+
+```typescript
+const pipeline = pipelineRegistry.resolvePipeline(state.rulesetVersion)
+pipeline.run(state, ctx, opts)
+```
+
+### GameState change required
+
+Add rulesetVersion to GameState:
+
+```typescript
+export interface GameState {
+  gameId: string;
+  rulesetVersion: 'sv' | 'bw' | 'dp'  // extensible — add formats as needed
+  ...
+}
+```
+
+### Deferred items
+- [ ] PipelineRegistry class
+- [ ] rulesetVersion field on GameState
+- [ ] Restructure src/engine/pipelines/ with common/ and per-format directories
+- [ ] sv/apply-damage.ts — ×2 Weakness, −30 Resistance
+- [ ] dp/apply-damage.ts — +30 Weakness, −30 Resistance
+- [ ] bw/apply-damage.ts — ×2 Weakness, −20 Resistance
+- [ ] Retro format card data (Base Set, DP-era sets, etc.)
+- [ ] Rules changelog document tracking what changed and when

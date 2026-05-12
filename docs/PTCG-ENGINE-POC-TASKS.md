@@ -108,3 +108,7 @@ npm run demo  →  full battle narration with coin flips, checkup phase, winner 
 - `src/shared/types.ts` refactor (EnergyType, PokemonType)
 - Real energy type matching in `checkEnergyCost`
 - Multi-prize KOs (ex, V, VSTAR)
+- PipelineRegistry and per-ruleset pipeline architecture
+- `rulesetVersion` field on `GameState`
+- Retro format support (Diamond & Pearl, Black & White)
+- Rules changelog document
