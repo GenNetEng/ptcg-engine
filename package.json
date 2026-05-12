@@ -6,7 +6,8 @@
     "dev": "tsx watch src/api/server.ts",
     "build": "tsc",
     "test": "vitest run",
-    "test:watch": "vitest"
+    "test:watch": "vitest",
+    "demo": "tsx src/demo/battle.ts"
   },
   "dependencies": {
     "fastify": "^4.28.1"

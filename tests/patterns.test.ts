@@ -140,7 +140,7 @@ describe('damage-plus-condition', () => {
 
   it('applies each valid special condition', () => {
     const pattern = patternRegistry.resolvePattern('damage-plus-condition');
-    const conditions = ['poisoned', 'burned', 'paralyzed', 'asleep', 'confused', 'badly-poisoned'];
+    const conditions = ['poisoned', 'burned', 'paralyzed', 'asleep', 'confused'];
 
     for (const condition of conditions) {
       const { engine, calls } = makeEngine();

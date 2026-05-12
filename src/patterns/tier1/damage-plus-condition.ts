@@ -1,8 +1,8 @@
 import { registerPattern } from '../pattern-registry.js';
-import type { SpecialCondition } from '../../engine/types.js';
+import type { SpecialConditionMarker } from '../../engine/types.js';
 
-const VALID_CONDITIONS = new Set<SpecialCondition>([
-  'poisoned', 'badly-poisoned', 'burned', 'paralyzed', 'asleep', 'confused',
+const VALID_CONDITIONS = new Set<SpecialConditionMarker['key']>([
+  'poisoned', 'burned', 'paralyzed', 'asleep', 'confused',
 ]);
 
 /**
@@ -30,13 +30,17 @@ registerPattern('damage-plus-condition', {
     if (typeof damage !== 'number') {
       throw new Error('damage-plus-condition: params.damage must be a number');
     }
-    if (typeof condition !== 'string' || !VALID_CONDITIONS.has(condition as SpecialCondition)) {
+    if (typeof condition !== 'string' || !VALID_CONDITIONS.has(condition as SpecialConditionMarker['key'])) {
       throw new Error(
         `damage-plus-condition: params.condition must be one of: ${[...VALID_CONDITIONS].join(', ')}`,
       );
     }
 
     engine.dealDamage(state, { target: ctx.defender, amount: damage });
-    engine.applyMarker(state, ctx.defender, { key: condition as SpecialCondition });
+    const alreadyHasCondition = ctx.defender.markers.some(m => m.key === condition);
+
+    if (!alreadyHasCondition) {
+      engine.applyMarker(state, ctx.defender, { key: condition as SpecialConditionMarker['key'] });
+    }
   },
 });
