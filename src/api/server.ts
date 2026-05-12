@@ -175,13 +175,19 @@ export function buildServer() {
 
 // ─── Entry point ──────────────────────────────────────────────────────────────
 
-const app = buildServer();
-const port = Number(process.env['PORT'] ?? 3001);
+// Only start the server when this file is run directly — not when imported by tests
+const isMain = process.argv[1]?.endsWith('server.ts') || 
+               process.argv[1]?.endsWith('server.js');
 
-app.listen({ port, host: '0.0.0.0' }, (err) => {
-  if (err) {
-    console.error(err);
-    process.exit(1);
-  }
-  console.log(`ptcg-engine listening on port ${port}`);
-});
+if (isMain) {
+  const app = buildServer();
+  const port = Number(process.env['PORT'] ?? 3001);
+
+  app.listen({ port, host: '0.0.0.0' }, (err) => {
+    if (err) {
+      console.error(err);
+      process.exit(1);
+    }
+    console.log(`ptcg-engine listening on port ${port}`);
+  });
+}

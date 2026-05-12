@@ -1,81 +1,81 @@
 # PTCG Engine POC — Task List
 
-The goal is the smallest thing that proves the concept. One card (Ribombee)
-resolving correctly through the new pipeline, with passing unit tests, and
-a single working API endpoint. No full game, no full set import, no complete
-marker system.
+The goal is the smallest thing that proves the concept. Two cards (Scyther and Snom)
+resolving correctly through the new pipeline, with passing unit tests, a single working
+API endpoint, and a text-based battle demo showing the checkup phase.
 
 ---
 
-## Step 1 — Repo Scaffold
-- [ ] Create `ptcg-engine` repo
-- [ ] Initialize `package.json` — Node 22, TypeScript 5.x, Fastify, Vitest, tsx
-- [ ] Configure `tsconfig.json` — NodeNext, strict mode
-- [ ] Write `Dockerfile.dev`
-- [ ] Write `docker-compose.dev.yml`
-- [ ] Write `.devcontainer/devcontainer.json`
-- [ ] Write `.dockerignore`
-- [ ] Confirm dev environment starts and hot-reloads
+## Step 1 — Repo Scaffold ✅
+- [x] Create `ptcg-engine` repo
+- [x] Initialize `package.json` — Node 22, TypeScript 5.x, Fastify, Vitest, tsx
+- [x] Configure `tsconfig.json` — NodeNext, strict mode
+- [x] Write `Dockerfile.dev`
+- [x] Write `docker-compose.dev.yml`
+- [x] Write `.devcontainer/devcontainer.json`
+- [x] Write `.dockerignore`
+- [x] Confirm dev environment starts and hot-reloads
 
 ---
 
-## Step 2 — Pattern Registry
-- [ ] Write `PatternDefinition` interface
-- [ ] Write `EngineAPI` interface (stubs only — no real implementations yet)
-- [ ] Write `AttackContext` interface
-- [ ] Write `PatternRegistry` class with `registerPattern` and `resolvePattern`
-- [ ] Export singleton `patternRegistry` instance
-- [ ] Write unit tests for the registry itself (unknown pattern throws, known pattern resolves)
+## Step 2 — Pattern Registry ✅
+- [x] Write `PatternDefinition` interface
+- [x] Write `EngineAPI` interface
+- [x] Write `AttackContext` interface
+- [x] Write `PatternRegistry` class with `registerPattern` and `resolvePattern`
+- [x] Export singleton `patternRegistry` instance
+- [x] Write unit tests for the registry (unknown pattern throws, known pattern resolves)
 
 ---
 
-## Step 3 — Two Patterns (enough to cover Ribombee)
-- [ ] Implement `damage-only` pattern + unit tests
-- [ ] Implement `damage-plus-condition` pattern + unit tests
-- [ ] Confirm both patterns call only `EngineAPI` methods — no raw effects
+## Step 3 — Two Patterns ✅
+- [x] Implement `damage-only` pattern + unit tests
+- [x] Implement `damage-plus-condition` pattern + unit tests
+- [x] Confirm both patterns call only `EngineAPI` methods — no raw effects
 
 ---
 
-## Step 4 — Stripped Attack Pipeline
-Only implement the steps Ribombee's attack actually touches. Stub or skip the rest.
-- [ ] `validateAttackPhase`
-- [ ] `checkSpecialConditions` (paralysis and sleep cancel only)
-- [ ] `checkEnergyCost`
-- [ ] `executePattern`
-- [ ] `applyDamage` (weakness + damage counters only — no modifier markers yet)
-- [ ] `resolveKOs`
-- [ ] `awardPrizes`
-- [ ] Unit tests for each step in isolation
+## Step 4 — Stripped Attack Pipeline ✅
+- [x] `validateAttackPhase`
+- [x] `checkSpecialConditions` (paralysis and sleep cancel only)
+- [x] `checkEnergyCost`
+- [x] `executePattern`
+- [x] `applyDamage`
+- [x] `resolveKOs`
+- [x] `awardPrizes`
+- [x] Unit tests for each step in isolation
 
 ---
 
-## Step 5 — Card Data
-- [ ] Write `CardData` TypeScript interface
-- [ ] Write Cutiefly as JSON
-- [ ] Write Ribombee as JSON — attack points at `damage-plus-condition` or whichever pattern applies
-- [ ] Write minimal `CardRegistry` that loads a single JSON file on startup
-- [ ] Unit test: registry returns correct card for a known ID, throws for unknown ID
+## Step 5 — Card Data ✅
+- [x] Write `CardData` and `PokemonCardData` TypeScript interfaces
+- [x] Write Scyther as JSON (damage-only)
+- [x] Write Snom as JSON (damage-plus-condition)
+- [x] Write minimal `CardRegistry` that loads `tef.json` on startup
+- [x] Unit tests: registry returns correct card, throws for unknown ID
 
 ---
 
-## Step 6 — Minimal API
-- [ ] Stub `GET /health` — returns `{ status: 'ok', engine: 'ptcg-engine', version: '0.1.0' }`
-- [ ] Stub `POST /games` — creates a game session, returns a `gameId`
-- [ ] Implement `POST /games/:gameId/actions` for attack action only
-- [ ] Confirm Ribombee's attack resolves through the pipeline via a real HTTP call
+## Step 6 — Minimal API ✅
+- [x] `GET /health` — returns `{ status: 'ok', engine: 'ptcg-engine', version: '0.1.0' }`
+- [x] `POST /games` — creates a game session, returns a `gameId`
+- [x] `POST /games/:gameId/actions` — attack action only
+- [x] Confirm Scyther's attack resolves via a real HTTP call
 
 ---
 
-## Step 7 — The Demo Test
-This is the test you show Joe. It should require no game instance, no server, no
-manual setup — just `npm test`.
-- [ ] Write an end-to-end unit test: Ribombee uses its attack, assert damage applied and condition marker set
-- [ ] Confirm it runs in under 1 second
-- [ ] Confirm output is readable — test names describe what is being tested, not implementation details
+## Step 7 — The Demo ✅
+- [x] Write end-to-end unit test: assert damage applied and condition marker set
+- [x] Confirm tests run in under 1 second
+- [x] Confirm output is readable — test names describe what is being tested
+- [x] Write `checkup.ts` — `checkSleep` with coin flip narration
+- [x] Write `src/demo/battle.ts` — full text-based battle with checkup phase
+- [x] Add `npm run demo` script
 
 ---
 
 ## Done When
+
 ```
 npm test
 
@@ -84,11 +84,14 @@ npm test
 ✓ damage-plus-condition applies correct condition marker
 ✓ paralyzed Pokémon cannot attack
 ✓ asleep Pokémon cannot attack
-✓ Ribombee resolves attack correctly
-✓ card registry returns Ribombee by ID
+✓ Scyther uses Cut Up — deals 10 damage to Snom
+✓ Snom uses Powder Snow — deals 10 damage and puts Scyther to sleep
+✓ card registry returns Scyther by ID
 ✓ card registry throws on unknown card ID
 
-8 tests passed in 0.3s
+60 tests passed in < 0.5s
+
+npm run demo  →  full battle narration with coin flips, checkup phase, winner declared
 ```
 
 ---
@@ -98,7 +101,10 @@ npm test
 - Tier 2 and Tier 3 patterns
 - Set import pipeline and CLI
 - Full 13-step attack pipeline
-- Between-turns pipeline
+- Full checkup phase (poison, burn)
 - REST API beyond the one attack action
 - WebSocket
 - Gitea + MicroK8s deployment
+- `src/shared/types.ts` refactor (EnergyType, PokemonType)
+- Real energy type matching in `checkEnergyCost`
+- Multi-prize KOs (ex, V, VSTAR)
